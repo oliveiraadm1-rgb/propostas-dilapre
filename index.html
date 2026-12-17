@@ -351,6 +351,74 @@ body.quick #qbar{display:flex}
 .paybox .pk b{display:block;font-size:20px;margin:4px 0;overflow-wrap:anywhere}
 .paybox .pk span{font-size:13px;color:var(--mut)}
 .pcopy{border:0;border-radius:12px;background:var(--a,#1f5eff);color:#fff;padding:13px 20px;font:inherit;font-weight:700;cursor:pointer}
+
+body.edit #edit,body.cli #clipage{display:block}
+#edit,#clipage{display:none}
+body.edit .layout,body.edit #catpage,body.edit #libpage,body.edit #home,body.cli .layout,body.cli #catpage,body.cli #libpage,body.cli #home{display:none!important}
+#edit .cwrap{padding-bottom:110px}
+.etop{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.esv{font-size:12px;color:#0a9b5c;font-weight:600}.esv.w{color:#b26a00}.esv.e{color:#c62828}
+.eseg{display:inline-flex;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:12px}
+.eseg button{border:0;background:#fff;padding:10px 22px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}
+.eseg button.on{background:#1f5eff;color:#fff}
+.er{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #eef1f8;flex-wrap:wrap}
+.er input{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:14px;background:#fafbfe;min-width:0}
+.er .eti{flex:1 1 180px}.er .epi{width:110px}
+.ecb{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.ecd{border:1.5px solid var(--line);border-radius:16px;padding:14px;background:#fff}
+.ecd.rec{border-color:#1f5eff;background:#f6f9ff}
+.ecd h4{margin:0 0 8px;font-size:15px}
+.ewarn{font-size:12px;margin-top:6px;font-weight:600;color:#0a9b5c}.ewarn.bad{color:#c62828;background:#fdecec;border-radius:8px;padding:6px 8px}
+.etot{display:flex;justify-content:space-between;font-size:16px;font-weight:800;padding-top:10px}
+#ebar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:8px;justify-content:flex-end;align-items:center;flex-wrap:wrap;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 30px rgba(11,19,48,.1)}
+body.edit #ebar{display:flex}
+#ebar .btn{padding:11px 16px;font-size:14px}
+#fab{display:none;position:fixed;right:22px;bottom:24px;z-index:45;width:56px;height:56px;border-radius:50%;border:0;background:#1f5eff;color:#fff;font-size:32px;line-height:1;cursor:pointer;box-shadow:0 10px 26px rgba(31,94,255,.45)}
+body.lib #fab{display:grid;place-items:center}
+.stg{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:12px 0}
+.stg button{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:10px 6px;text-align:center;cursor:pointer;font-family:inherit;color:var(--ink)}
+.stg button b{display:block;font-size:22px}.stg button small{font-size:11px;color:var(--mut);font-weight:700}
+.stg button.on{border-color:#1f5eff;background:#eef3ff}
+.prow{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;flex-wrap:wrap}
+.prow .pi{flex:1 1 220px;min-width:0}.prow .pi b{display:block;font-size:15px;overflow-wrap:anywhere}.prow .pi span{font-size:12px;color:var(--mut)}
+.prow .pa{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.pa .stsel{border:1px solid var(--line);border-radius:9px;padding:7px;font:inherit;font-size:12px;background:#fff}
+.ib2{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.ib2 svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ib2:hover{background:#eef3ff;color:#1f5eff}
+#pv,#ct{display:none;position:fixed;inset:0;z-index:90;background:rgba(11,19,48,.55);padding:14px;overflow:auto}
+#pv.on,#ct.on{display:block}
+.pvb,.ctb{background:#fff;border-radius:16px;max-width:900px;margin:0 auto;padding:12px 14px}
+.pvh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;position:sticky;top:-12px;background:#fff;padding:6px 0;z-index:3;flex-wrap:wrap}
+.ctdoc{font-size:13.5px;line-height:1.7;color:#111;padding:6px 10px}
+.ctdoc h1{font-size:16px;text-align:center;margin:6px 0 14px}.ctdoc p{margin:0 0 9px;text-align:justify}.ctdoc h3{font-size:13.5px;margin:16px 0 6px}
+.ctdoc .li{padding-left:16px}.ctdoc .miss{background:#fff4dc;color:#8a5a00;border-radius:4px;padding:0 4px;font-weight:700}
+.ctdoc .sg{margin-top:34px;text-align:center}
+#ctwarn .warn{font-size:13px;color:#8a5a00;background:#fff4dc;padding:8px 10px;border-radius:8px;margin:6px 0}
+#ctsel{margin:6px 0;font-size:13px}#ctsel select{border:1px solid var(--line);border-radius:8px;padding:6px;font:inherit}
+.clr{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;padding:0 14px}
+.clr summary{cursor:pointer;padding:12px 0;font-weight:700;font-size:14px}
+.clr .two{margin-bottom:0}
+@media(min-width:700px){
+ body:not(.login):not(.view){padding-left:200px}
+ .hdr{position:fixed;left:0;top:0;bottom:0;width:200px;height:auto;flex-direction:column;align-items:stretch;gap:6px;padding:16px 10px;border-right:1px solid var(--line);border-bottom:0;background:#fff}
+ .hdr .brandw{flex:none;padding:4px 6px 14px}
+ .hdr .tabs{flex:none;flex-direction:column;justify-content:flex-start;align-items:stretch;gap:2px}
+ .hdr .tab{justify-content:flex-start;width:100%}
+ #hPdf{display:none}
+ .hdr .hi{margin-top:auto;width:100%}
+ #ebar{left:200px}
+ #fab{right:30px}
+}
+@media print{
+ #ebar,#fab,#edit,#clipage{display:none!important}
+ body.pdfpv>*:not(#pv){display:none!important}
+ body.pdfpv #pv{position:static;display:block!important;background:none;padding:0;overflow:visible}
+ body.pdfpv .pvb{max-width:none;padding:0;border-radius:0}body.pdfpv .pvh{display:none}
+ body.pdfct>*:not(#ct){display:none!important}
+ body.pdfct #ct{position:static;display:block!important;background:none;padding:0;overflow:visible}
+ body.pdfct .ctb{max-width:none;padding:0}body.pdfct .pvh,body.pdfct #ctwarn,body.pdfct #ctsel{display:none}
+}
 </style>
 </head>
 <body>
@@ -389,7 +457,10 @@ body.quick #qbar{display:flex}
   <div style="display:none"><button id="cBack"></button><button id="cSave"></button></div>
   <div id="catform"></div>
 </div></div>
-<div id="quick"><div class="cwrap"><div id="qbody"></div></div><div id="qbar"></div></div>
+<div id="edit"><div class="cwrap"><div id="ebody"></div></div><div id="ebar"></div>
+<datalist id="dlsug"></datalist><datalist id="dlcli"></datalist></div>
+<div id="clipage"><div class="cwrap"><div class="wtop"><span class="wk">Clientes</span></div><h2 class="wt">Seus clientes</h2><p class="ws">Cadastre uma vez. Os dados entram sozinhos nas propostas e nos contratos.</p><div id="cliList"></div><button class="btn pri" id="cliAdd" type="button">+ Novo cliente</button></div></div>
+<button id="fab" type="button" aria-label="Nova proposta">+</button>
 <div id="home"><div id="homebrand"></div></div>
 <div id="vprog"></div>
 <div id="dim"></div>
@@ -414,6 +485,8 @@ body.quick #qbar{display:flex}
   </div>
 </div></div>
 
+<div id="pv"><div class="pvb"><div class="pvh"><b>Prévia da proposta</b><span><button class="btn sm" id="pvPdf" type="button">Baixar PDF</button> <button class="btn sm ghost" id="pvX" type="button">Fechar</button></span></div><div class="doc" id="pvdoc"></div></div></div>
+<div id="ct"><div class="ctb"><div class="pvh"><b>Contrato</b><span><button class="btn sm ghost" id="ctEdit" type="button">Editar proposta</button> <button class="btn sm" id="ctPdf" type="button">Baixar PDF</button> <button class="btn sm pri" id="ctCopy" type="button">Copiar texto</button> <button class="btn sm ghost" id="ctX" type="button">Fechar</button></span></div><div id="ctsel"></div><div id="ctwarn"></div><div class="ctdoc" id="ctdoc"></div></div></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const $=s=>document.querySelector(s);
@@ -424,8 +497,8 @@ const lines=t=>String(t||'').split('\n').map(x=>x.trim()).filter(Boolean);
 const today=()=>new Date().toLocaleDateString('pt-BR',{day:'2-digit',month:'long',year:'numeric'});
 
 function defaults(){return{
-  agency:{name:'Dilapre Digital',whatsapp:'',email:'',site:'',logo:'',color:'#1f5eff',pixKey:'',pixType:'',pixName:'',payNote:''},
-  client:{name:'',company:'',whatsapp:''},
+  agency:{name:'Dilapre Digital',whatsapp:'',email:'',site:'',logo:'',color:'#1f5eff',pixKey:'',pixType:'',pixName:'',payNote:'',legalName:'',cnpj:'',address:'',bank:''},
+  client:{name:'',company:'',whatsapp:'',doc:'',address:''},
   title:'Proposta de Marketing Digital',
   date:today(),validity:7,
   intro:'Olá! Preparei esta proposta pensando nos objetivos do seu negócio. Aqui você encontra como vamos posicionar sua marca, atrair mais clientes e transformar suas redes sociais em uma máquina de contatos.',
@@ -463,7 +536,7 @@ function comboInfo(p,services){
   return{ss,avulso,price,save,pct:avulso>0?Math.round(save/avulso*100):0,items:[...ss.map(x=>(q(x)>1?q(x)+'× ':'')+ttl(x.title)),...lines(p.items)]};
 }
 function totals(d){
-  const sel=d.plans.length?(d.plans[d._pick??d.selected]||null):null;let m=0,u=0;
+  const sel=(d.plans.length&&d.mode!=='avulso')?(d.plans[d._pick??d.selected]||null):null;let m=0,u=0;
   const q=x=>Math.max(1,Math.round(+x.qty||1));
   if(sel){m=+sel.price||0;d.services.filter(x=>x.on&&x.type==='unico'&&!(sel.svc||[]).includes(x.id)).forEach(x=>{u+=(+x.price||0)*q(x)})}
   else d.services.filter(x=>x.on).forEach(x=>{if(x.type==='unico')u+=(+x.price||0)*q(x);else m+=(+x.price||0)*q(x)});
@@ -479,6 +552,7 @@ const waLink=d=>{
 
 /* ---------- render da proposta ---------- */
 function renderDoc(d){
+  if(d.mode)return renderNew(d);
   const qy=x=>Math.max(1,Math.round(+x.qty||1)),qp=x=>qy(x)>1?qy(x)+'× ':'';const t=totals(d),a=d.agency,svc=d.services.filter(s=>s.on),selI=d._pick??d.selected,maxM=Math.max(0,...d.plans.map(p=>+p.months||0));
   const who=[d.client.name,d.client.company].filter(Boolean).join(' · ')||'Seu cliente';
   return `
@@ -546,7 +620,7 @@ const META={
  5:['Revise e envie','Confira como o cliente vai ver. Depois salve e gere o link.']};
 function goStep(k){
   if(k==='next')STEP=Math.min(5,STEP+1);else if(k==='prev')STEP=Math.max(1,STEP-1);
-  else if(k==='brand'){openCat(1);return}else if(k==='quick'){qShow();return}else if(k==='back')STEP=LAST||1;else STEP=+k;
+  else if(k==='brand'){openCat(1);return}else if(k==='back')STEP=LAST||1;else STEP=+k;
   buildForm();window.scrollTo({top:0,behavior:'smooth'});
   if(STEP===5)autoSave();
 }
@@ -651,7 +725,7 @@ function buildForm(){
   document.body.classList.toggle('rev',STEP===5);
   const m=META[STEP];
   const head=STEP===0?`<div class="wtop"><span class="wk">Configurações</span></div>`:
-   `<div class="wtop"><span class="wk">Etapa ${STEP} de 5</span><span><button class="btn sm ghost" data-act="go:quick">⚡ Tela rápida</button> <button class="btn sm ghost" data-act="go:brand">⚙ Minha empresa</button></span></div>
+   `<div class="wtop"><span class="wk">Etapa ${STEP} de 5</span><button class="btn sm ghost" data-act="go:brand">⚙ Minha empresa</button></div>
     <div class="prog">${STEPS.map((n,i)=>`<button class="seg ${i+1<=STEP?'on':''} ${i+1===STEP?'cur':''}" data-act="go:${i+1}"><span></span><em>${n}</em></button>`).join('')}</div>`;
   const nav=STEP===0?`<div class="wnav"><span></span><button class="btn pri" data-act="go:back">Concluir</button></div>`:
     `<div class="wnav">${STEP>1?'<button class="btn ghost" data-act="go:prev">← Voltar</button>':'<span></span>'}${STEP<5?'<button class="btn pri" data-act="go:next">Continuar →</button>':'<span></span>'}</div>`;
@@ -845,80 +919,14 @@ function sampleCat(){
 }
 const catDefault=()=>Object.assign(sampleCat(),{brand:Object.assign({},S.agency)});
 
-const GRPS=['Social media','Design','Tráfego pago','Landing pages e sites','Captação e edição de vídeo','Outros'];
-const SEED=[
-['Social media','Planejamento e calendário de conteúdo','mensal','Calendário editorial mensal com temas e formatos alinhados ao seu negócio.'],
-['Social media','Criação de posts de feed','mensal','Artes para o feed com identidade da marca, legenda e chamada para ação.'],
-['Social media','Criação de carrosséis','mensal','Carrosséis educativos e de venda, pensados para salvar e compartilhar.'],
-['Social media','Stories','mensal','Sequências de stories para engajar e levar o público ao contato.'],
-['Social media','Roteiro e legenda','mensal','Roteiros e legendas estratégicas para cada publicação.'],
-['Social media','Community: respostas e interação','mensal','Respostas a comentários e directs para manter o perfil ativo.'],
-['Social media','Relatório mensal de resultados','mensal','Relatório com alcance, engajamento e próximos passos.'],
-['Social media','Estratégia e reposicionamento de perfil','unico','Diagnóstico e definição de posicionamento, tom de voz e linha editorial.'],
-['Social media','Bio e capas de destaque','unico','Biografia otimizada e capas de destaque no padrão da marca.'],
-['Design','Identidade visual e logo','unico','Criação de logotipo, paleta de cores e tipografia.'],
-['Design','Manual de marca','unico','Guia com regras de uso da marca para manter a consistência.'],
-['Design','Posts e artes avulsas','unico','Artes sob demanda para campanhas, datas e ofertas.'],
-['Design','Apresentação comercial','unico','Apresentação institucional ou comercial em PDF/slides.'],
-['Design','Materiais impressos (cartão, panfleto, banner)','unico','Peças prontas para impressão, com arquivos em alta qualidade.'],
-['Design','Catálogo digital','unico','Catálogo de produtos ou serviços em PDF, pronto para enviar.'],
-['Design','Kit de redes sociais','unico','Modelos de posts, stories e capas para uso recorrente.'],
-['Design','Criativos para redes sociais','mensal','Criativos mensais para publicações e campanhas.'],
-['Tráfego pago','Gestão de Meta Ads','mensal','Campanhas no Instagram e Facebook. A verba é paga à parte, direto na plataforma.'],
-['Tráfego pago','Google Ads','mensal','Campanhas na rede de pesquisa e display. Verba paga à parte.'],
-['Tráfego pago','TikTok Ads','mensal','Campanhas no TikTok. Verba paga à parte.'],
-['Tráfego pago','Configuração de pixel e conversões','unico','Instalação e teste do pixel e dos eventos de conversão.'],
-['Tráfego pago','Criação de campanha','unico','Estrutura, públicos e configuração da campanha.'],
-['Tráfego pago','Criativos para anúncios','mensal','Artes e vídeos pensados para converter em anúncios.'],
-['Tráfego pago','Remarketing','mensal','Reimpacto de quem já visitou o perfil ou site.'],
-['Tráfego pago','Otimização e relatório semanal','mensal','Ajustes constantes e relatório semanal de resultados.'],
-['Landing pages e sites','Landing page de captura','unico','Página focada em gerar contatos, com formulário e WhatsApp.'],
-['Landing pages e sites','Página de vendas','unico','Página persuasiva para vender um produto ou serviço.'],
-['Landing pages e sites','Página de evento/lançamento','unico','Página de inscrição para eventos, aulas e lançamentos.'],
-['Landing pages e sites','Integração WhatsApp/formulário','unico','Integração dos contatos com WhatsApp, e-mail ou planilha.'],
-['Landing pages e sites','Manutenção de landing page','mensal','Ajustes, testes e melhorias contínuas na página.'],
-['Landing pages e sites','Site institucional','unico','Site profissional com páginas de empresa, serviços e contato.'],
-['Landing pages e sites','Loja virtual/e-commerce','unico','Loja online com catálogo, carrinho e pagamento.'],
-['Landing pages e sites','SEO básico','unico','Otimização para aparecer melhor nas buscas do Google.'],
-['Landing pages e sites','Google Meu Negócio','unico','Criação e otimização do perfil no Google Maps.'],
-['Landing pages e sites','Hospedagem e domínio','mensal','Hospedagem, domínio e suporte técnico do site.'],
-['Landing pages e sites','Manutenção mensal do site','mensal','Atualizações, backup e segurança do site.'],
-['Captação e edição de vídeo','Captação diária','unico','Diária de gravação com equipamento profissional.'],
-['Captação e edição de vídeo','Captação meia diária','unico','Meia diária de gravação com equipamento profissional.'],
-['Captação e edição de vídeo','Edição de vídeos (reels e shorts)','mensal','Edição com cortes, legendas, trilha e motions para vídeos curtos.'],
-['Captação e edição de vídeo','Edição de vídeo longo/YouTube','unico','Edição de vídeos longos com ritmo, legenda e identidade visual.'],
-['Captação e edição de vídeo','Vídeo institucional','unico','Vídeo de apresentação da empresa, do roteiro à edição.'],
-['Captação e edição de vídeo','Vídeo de produto','unico','Vídeo para destacar produtos e diferenciais.'],
-['Captação e edição de vídeo','Cobertura de evento','unico','Captação e edição de eventos, com entrega de highlights.'],
-['Captação e edição de vídeo','Legendas e motion','unico','Legendas dinâmicas e animações para vídeos prontos.'],
-['Captação e edição de vídeo','Roteiro de vídeo','unico','Roteiros estratégicos para vídeos de venda e autoridade.'],
-['Captação e edição de vídeo','Cortes de podcast','mensal','Cortes verticais de podcasts e lives para Reels e Shorts.'],
-['Outros','Consultoria e mentoria','unico','Sessões de consultoria e mentoria para equipe ou empresa.'],
-['Outros','Reunião estratégica','unico','Reunião de planejamento e definição de metas.']
-];
-function grpOf(x){
-  if(x.grp)return x.grp;const t=(x.title||'').toLowerCase();
-  if(/v[ií]deo|capta|reel|edi[cç]/.test(t))return GRPS[4];
-  if(/tr[aá]fego|ads|campanha|pixel|remarketing|an[uú]ncio/.test(t))return GRPS[2];
-  if(/landing|site|p[aá]gina|loja|seo|hospedagem|google/.test(t))return GRPS[3];
-  if(/design|logo|marca|arte|identidade|cat[aá]logo|impress|apresenta/.test(t))return GRPS[1];
-  if(/social|rede|post|stories|carross|conte[uú]do|community|calend|bio|perfil/.test(t))return GRPS[0];
-  return GRPS[5];
-}
-function seedCat(c){
-  let ch=false;c.services.forEach(x=>{if(!x.grp){x.grp=grpOf(x);ch=true}});
-  if(!c.seeded){const have=new Set(c.services.map(x=>(x.title||'').toLowerCase().trim()));
-    SEED.forEach(([g,t,ty,d])=>{if(!have.has(t.toLowerCase())){c.services.push({id:uid(),title:t,desc:d,price:0,type:ty,grp:g});ch=true}});
-    c.seeded=1;ch=true}
-  return ch;
-}
 let CATDIRTY=false;
 async function loadCat(){
   if(CAT)return CAT;
   const {data}=await sb.from('catalog').select('data').maybeSingle();
-  CAT=Object.assign(catDefault(),(data&&data.data)||{});
-  CAT.services=CAT.services.map(x=>Object.assign({price:0,type:'mensal'},x));CAT.plans=CAT.plans.map(x=>Object.assign({months:3,svc:[],items:''},x));CAT.extras=CAT.extras||[];
-  CAT.brand=Object.assign({},S.agency,CAT.brand||{});if(seedCat(CAT))CATDIRTY=true;return CAT;
+  const raw=(data&&data.data)||{};
+  CAT={brand:Object.assign({},S.agency,raw.brand||{}),rules:Object.assign({},RULES,raw.rules||{}),combos:(raw.combos&&raw.combos.length===3)?raw.combos:JSON.parse(JSON.stringify(DEF_COMBOS)),services:[],plans:[],extras:[]};
+  if((raw.services&&raw.services.length)||(raw.plans&&raw.plans.length)||!raw.combos)CATDIRTY=true;
+  return CAT;
 }
 const CSTEPS=['Marca','Serviços','Combos','Extras'];var CSTEP=1;
 const CMETA={1:['Minha empresa','Dados da sua empresa e Pix: aparecem automaticamente em todas as propostas.'],2:['Seus serviços','O que você presta, o que está incluso e o valor avulso de cada um.'],3:['Seus combos','Junte serviços, defina o preço do combo e o contrato mínimo. Quanto mais serviços, maior a economia.'],4:['Extras','Itens avulsos: setup, filmagem extra, gestão de verba e o que mais você cobrar.']};
@@ -993,7 +1001,7 @@ $('#catform').addEventListener('click',e=>{
   }
   buildCat();
 });
-async function openCat(n){if(n)CSTEP=n;await loadCat();buildCat();document.body.classList.remove('lib','home','quick');document.body.classList.add('cat');window.scrollTo(0,0)}
+async function openCat(n){if(n)CSTEP=n;await loadCat();buildCat();document.body.classList.remove('lib','home','edit','cli');document.body.classList.add('cat');window.scrollTo(0,0)}
 $('#bCat').onclick=()=>openCat();
 $('#cBack').onclick=goHome;
 $('#cSave').onclick=()=>saveCat();
@@ -1014,7 +1022,7 @@ $('#pickOk').onclick=()=>{
 };
 
 /* ---------- cabeçalho claro + barra de abas ---------- */
-const IC={cog:'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19 12l2-1-2-4-2 .5-1.5-1L15 4h-4l-.5 2.5-1.5 1L7 7l-2 4 2 1v1.5L5 15l2 4 2-.5 1.5 1L11 22h4l.5-2.5 1.5-1 2 .5 2-4-2-1z',folder:'M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z',plus:'M12 5v14M5 12h14',copy:'M8 8h11a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zM16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h2',book:'M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4zM5 17a3 3 0 0 1 3-3h11',save:'M5 4h11l3 3v13H5zM8 4v5h7V4M8 20v-6h8v6',link:'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',down:'M12 4v11M8 11l4 4 4-4M5 20h14',out:'M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 8l4 4-4 4M19 12H9',trash:'M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3'};
+const IC={pencil:'M4 20h4L18.5 9.5a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4',invoice:'M7 3h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2-3 2V5a2 2 0 0 1 2-2zM9 8h6M9 12h6',doc:'M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM14 3v5h5M9 13h6M9 17h6',users:'M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2 20c0-3.3 3.1-6 7-6s7 2.7 7 6M17 4.5a3.5 3.5 0 0 1 0 6.5M19 14.5c1.8.8 3 2.4 3 5.5',cog:'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19 12l2-1-2-4-2 .5-1.5-1L15 4h-4l-.5 2.5-1.5 1L7 7l-2 4 2 1v1.5L5 15l2 4 2-.5 1.5 1L11 22h4l.5-2.5 1.5-1 2 .5 2-4-2-1z',folder:'M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z',plus:'M12 5v14M5 12h14',copy:'M8 8h11a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1zM16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h2',book:'M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4zM5 17a3 3 0 0 1 3-3h11',save:'M5 4h11l3 3v13H5zM8 4v5h7V4M8 20v-6h8v6',link:'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',down:'M12 4v11M8 11l4 4 4-4M5 20h14',out:'M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 8l4 4-4 4M19 12H9',trash:'M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3'};
 const ico=n=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[n]}"/></svg>`;
 function renderBrand(){
   const a=S.agency,el=$('#hbrand');if(!el)return;
@@ -1022,62 +1030,38 @@ function renderBrand(){
   const hb=$('#homebrand');if(hb)hb.innerHTML=a.logo?`<img src="${esc(a.logo)}" alt="">`:`<span class="mono">${esc((a.name||'P').trim().charAt(0).toUpperCase())}</span><span>${esc(a.name||'Propostas')}</span>`;
   el.innerHTML=a.logo?`<img src="${esc(a.logo)}" alt="${esc(a.name)}">`:`<span class="mono">${esc((a.name||'P').trim().charAt(0).toUpperCase())}</span><span>${esc(a.name||'Propostas')}</span>`;
 }
-$('#tabs').innerHTML=[['tLib','folder','Propostas'],['tNew','plus','Nova'],['tDup','copy','Duplicar'],['tCat','book','Catálogo'],['tEmp','cog','Empresa'],['tSave','save','Salvar'],['tLink','link','Link','pri']].map(([id,i,l,c])=>`<button class="tab ${c||''}" id="${id}"><span class="ic">${ico(i)}</span>${l}</button>`).join('');
-$('#hPdf').innerHTML=ico('down');$('#hOut').innerHTML=ico('out');
-const leaveCat=()=>document.body.classList.remove('cat','lib','home','quick');
-function goHome(){document.body.classList.remove('cat','lib','quick');document.body.classList.add('home');window.scrollTo(0,0)}
-const needDoc=()=>document.body.classList.contains('home')&&(toast('Abra ou crie uma proposta primeiro'),true);
-$('#tNew').onclick=()=>qNew();
-$('#tDup').onclick=async()=>{if(needDoc())return;const q=document.body.classList.contains('quick');if(!q)leaveCat();await $('#bDup').onclick();if(q)qShow()};
-$('#tSave').onclick=()=>{if(needDoc())return;$('#bSave').click()};
-$('#tLink').onclick=()=>{if(needDoc())return;if(document.body.classList.contains('quick'))qGen();else{leaveCat();$('#bLink').click()}};
+$('#tabs').innerHTML=[['tLib','folder','Propostas'],['tCli','users','Clientes'],['tEmp','cog','Empresa']].map(([id,i,l])=>`<button class="tab" id="${id}"><span class="ic">${ico(i)}</span>${l}</button>`).join('');
+const leaveCat=()=>document.body.classList.remove('cat','lib','home','edit','cli');
+function goHome(){openLibPage()}
+$('#tLib').onclick=()=>openLibPage();
+$('#tCli').onclick=()=>openCli();
 $('#tEmp').onclick=()=>openCat(1);
-$('#tCat').onclick=()=>document.body.classList.contains('cat')?goHome():openCat();
-$('#hPdf').onclick=()=>{if(needDoc())return;leaveCat();$('#bPdf').click()};
 $('#hbrand').onclick=goHome;
 $('#hOut').onclick=()=>$('#bOut').click();
-new MutationObserver(()=>{$('#tCat').classList.toggle('on',document.body.classList.contains('cat'));$('#tLib').classList.toggle('on',document.body.classList.contains('lib'))}).observe(document.body,{attributes:true,attributeFilter:['class']});
+new MutationObserver(()=>{const bc=document.body.classList;$('#tEmp').classList.toggle('on',bc.contains('cat'));$('#tLib').classList.toggle('on',bc.contains('lib')||bc.contains('edit'));$('#tCli').classList.toggle('on',bc.contains('cli'))}).observe(document.body,{attributes:true,attributeFilter:['class']});
 const cacheBrand=()=>{try{const b=CAT.brand;localStorage.setItem('dp_brand',JSON.stringify({name:b.name,logo:b.logo,color:b.color}))}catch(e){}};
 async function openProposal(id){
   const {data,error}=await sb.from('proposals').select('id,public_id,data').eq('id',id).single();
   if(error){toast(error.message,true);return}
   S=Object.assign(defaults(),data.data);if(CAT&&CAT.brand)S.agency=Object.assign({},CAT.brand);
   curRow={id:data.id,public_id:data.public_id};DIRTY=false;STEP=1;leaveCat();buildForm();paint();refreshSaved();window.scrollTo(0,0);
-  if(qNorm())qShow();
+  if(S.mode)eShow();
 }
 let LIB=[];
 async function openLibPage(){
-  document.body.classList.remove('cat','home','quick');document.body.classList.add('lib');
+  document.body.classList.remove('cat','home','edit','cli');document.body.classList.add('lib');
   $('#libgrid').innerHTML='<p class="empty">Carregando…</p>';
   const {data}=await sb.from('proposals').select('id,public_id,client,title,views,last_viewed_at,updated_at,status,data').order('updated_at',{ascending:false});
   LIB=data||[];drawLib();window.scrollTo(0,0);
 }
 var LF='todas';
-const STN={rascunho:'Rascunho',enviada:'Enviada',visualizada:'Visualizada',aceita:'Aceita',recusada:'Recusada'};
-const stOf=r=>{const s=r.status||'rascunho';return s==='enviada'&&r.views>0?'visualizada':s};
+const STN={rascunho:'Aberta',enviada:'Encaminhada',visualizada:'Em análise',aceita:'Fechada',recusada:'Cancelada'};
+const stOf=r=>r.status||'rascunho';
 const infoOf=r=>{try{const d=Object.assign(defaults(),r.data||{}),t=totals(d);
   const sv=d.services.filter(x=>x.on).map(x=>ttl(x.title));
   const label=t.sel?`Combo ${ttl(t.sel.name)}${t.months>0?' · contrato mínimo de '+t.months+' meses':''}`:(sv.length?'Avulso: '+sv.slice(0,3).join(', ')+(sv.length>3?' +'+(sv.length-3):''):'Nenhum serviço incluído');
   return{m:t.mt||0,u:t.u||0,label}}catch(e){return{m:0,u:0,label:''}}};
 const valChips=i=>(i.m>0?`<span class="chip val">${brl(i.m)}/mês</span>`:'')+(i.u>0?`<span class="chip val">${brl(i.u)} único</span>`:'')+(i.m<=0&&i.u<=0?'<span class="chip">Sem valor</span>':'');
-function drawLib(){
-  const q=($('#libq').value||'').toLowerCase(),fd=d=>d?new Date(d).toLocaleDateString('pt-BR'):'';
-  const grp={todas:()=>true,rascunho:s=>s==='rascunho',enviadas:s=>s==='enviada'||s==='visualizada',aceitas:s=>s==='aceita'};
-  const L=LIB.filter(r=>((r.client||'')+' '+(r.title||'')).toLowerCase().includes(q)&&grp[LF](stOf(r)));
-  const sumv=arr=>{const t=arr.map(infoOf);return{m:t.reduce((a,x)=>a+x.m,0),u:t.reduce((a,x)=>a+x.u,0)}};
-  const live=LIB.filter(r=>stOf(r)!=='recusada'),acc=LIB.filter(r=>stOf(r)==='aceita'),tl=sumv(live),ta=sumv(acc);
-  const sub=v=>v.u>0?`<small>+ ${brl(v.u)} em pagamentos únicos</small>`:'<small>Sem pagamentos únicos</small>';
-  $('#lstat').innerHTML=`<div><small>Total das propostas · ${live.length}</small><b>${brl(tl.m)}/mês</b>${sub(tl)}</div><div><small>Aceitas · ${acc.length}</small><b>${brl(ta.m)}/mês</b>${sub(ta)}</div>`;
-  $('#lflt').innerHTML=[['todas','Todas'],['rascunho','Rascunhos'],['enviadas','Enviadas'],['aceitas','Aceitas']].map(([k,n])=>`<button class="${LF===k?'on':''}" data-lf="${k}">${n}</button>`).join('');
-  $('#libsub').textContent=LIB.length?'Toque em Abrir para editar ou mude o status de cada proposta.':'Você ainda não salvou nenhuma proposta.';
-  $('#libgrid').innerHTML=L.length?L.map(r=>{const st=stOf(r),dias=r.last_viewed_at?Math.floor((Date.now()-new Date(r.last_viewed_at))/864e5):0;
-    const inf=infoOf(r);
-    return `<div class="pc"><div style="display:flex;align-items:center;gap:8px"><b style="flex:1">${esc(r.client||'Sem cliente')}</b><span class="st st-${st}">${STN[st]}</span></div><div class="t2">${esc((r.title||'').split('\n')[0])}</div>
-    <div class="inc">${esc(inf.label)}</div>
-    ${st==='visualizada'&&dias>=3?`<div class="fu">Visualizada há ${dias} dias, sem resposta. Que tal chamar o cliente?</div>`:''}
-    <div class="meta2">${valChips(inf)}<span class="chip ${r.views?'hot':''}">${r.views||0} ${r.views===1?'visualização':'visualizações'}</span><span class="chip">${fd(r.updated_at)}</span></div>
-    <div class="pca"><button class="btn pri" data-lo="${r.id}">Abrir</button><button class="btn" data-lc="${r.public_id}">${ico('link')}Copiar link</button><button class="btn" data-ld="${r.id}">${ico('copy')}Duplicar</button><select class="stsel" data-ls="${r.id}" aria-label="Status">${Object.keys(STN).map(k=>`<option value="${k}" ${(r.status||'rascunho')===k?'selected':''}>${STN[k]}</option>`).join('')}</select><button class="btn ghost" data-lx="${r.id}" aria-label="Excluir">${ico('trash')}</button></div></div>`}).join(''):`<p class="empty">${LIB.length?'Nenhuma proposta encontrada.':'Crie sua primeira proposta pela aba Nova.'}</p>`;
-}
 $('#lflt').addEventListener('click',e=>{const b=e.target.closest('[data-lf]');if(b){LF=b.dataset.lf;drawLib()}});
 $('#libgrid').addEventListener('change',async e=>{const el=e.target.closest('[data-ls]');if(!el)return;
   const {error}=await sb.from('proposals').update({status:el.value}).eq('id',el.dataset.ls);
@@ -1113,130 +1097,436 @@ $('#doc').addEventListener('click',async e=>{
 });
 window.addEventListener('scroll',()=>{if(!document.body.classList.contains('view'))return;const h=document.documentElement.scrollHeight-innerHeight;$('#vprog').style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
 
-/* ---------- tela rápida ---------- */
-let CLIENTS=[],QOPEN=new Set([0]);
+/* ---------- novo fluxo: editor, painel, contrato, clientes, empresa ---------- */
+const SUG=['Gerenciamento de redes sociais','Planejamento e calendário de conteúdo','Criação de posts de feed','Criação de carrosséis','Stories','Roteiro e legenda','Community: respostas e interação','Relatório mensal de resultados','Estratégia e reposicionamento de perfil','Bio e capas de destaque','Identidade visual e logo','Manual de marca','Posts e artes avulsas','Apresentação comercial','Materiais impressos (cartão, panfleto, banner)','Catálogo digital','Kit de redes sociais','Criativos para redes sociais','Gestão de tráfego pago','Gestão de Meta Ads','Google Ads','TikTok Ads','Configuração de pixel e conversões','Criação de campanha','Criativos para anúncios','Remarketing','Otimização e relatório semanal','Landing page de captura','Página de vendas','Página de evento/lançamento','Integração WhatsApp/formulário','Manutenção de landing page','Site institucional','Loja virtual/e-commerce','SEO básico','Google Meu Negócio','Hospedagem e domínio','Manutenção mensal do site','Captação diária','Captação meia diária','Edição de vídeos (reels e shorts)','Edição de vídeo longo/YouTube','Vídeo institucional','Vídeo de produto','Cobertura de evento','Legendas e motion','Roteiro de vídeo','Cortes de podcast','Consultoria e mentoria','Reunião estratégica'];
+const RULES={dueDay:10,multa:5,juros:1,rescisao:20,aviso:30,foro:'Senador Canedo, GO'};
+const DEF_COMBOS=[
+ {id:'c1',name:'Iniciante',price:650,avulso:900,months:3,items:'Gerenciamento de redes sociais\nPlanejamento de conteúdo\n8 posts de feed por mês\nRoteiro e legenda\nRelatório mensal de resultados',verba:''},
+ {id:'c2',name:'Intermediário',price:1500,avulso:2300,months:3,items:'Tudo do Iniciante\n12 posts de feed por mês\nCarrosséis e stories\nGestão de tráfego pago (Meta Ads)\nCriativos para anúncios\nRelatório semanal',verba:'Verba de anúncios de até R$ 10.000,00 por mês, paga direto na plataforma.'},
+ {id:'c3',name:'Premium completo',price:3000,avulso:4600,months:3,items:'Tudo do Intermediário\nConteúdo 3x por semana\nPosts comemorativos\nEdição de reels\nCommunity e interação\nReunião estratégica mensal\nServiços extras sob pedido',verba:'Verba de anúncios de até R$ 20.000,00 por mês, paga direto na plataforma. Acima disso, combinamos outro valor.'}];
+let CLIENTS=[];
 async function loadClients(){try{const {data}=await sb.from('clients').select('*').order('name');CLIENTS=data||[]}catch(e){CLIENTS=[]}}
-const qy2=x=>Math.max(1,Math.round(+x.qty||1));
-const qOn=()=>S.services.filter(x=>x.on!==false);
-const qMon=()=>qOn().filter(x=>x.type!=='unico');
-const qSvc=cid=>S.services.find(x=>x.cid===cid&&x.on!==false);
-const qIsCat=x=>x.cid&&CAT.services.some(c=>c.id===x.cid);
-function qNorm(){
-  if(!S.client.whatsapp)S.client.whatsapp='';
-  const mon=qMon();
-  if(S.plans.length>1)return false;
-  if(S.plans.length===1){const p=S.plans[0];const a=[...(p.svc||[])].sort().join(),b=mon.map(x=>x.id).sort().join();if(a!==b||mon.length<2)return false;
-    mon.forEach(x=>{if(x.qty==null)x.qty=(p.qty&&p.qty[x.id])||1});S.selected=0;delete S._pick}
-  S.services.forEach(x=>{if(x.qty==null)x.qty=1});
-  return true;
+const qn=x=>Math.max(1,Math.round(+x.qty||1));
+const p2=n=>String(n).padStart(2,'0'),fmtD=d=>`${p2(d.getDate())}/${p2(d.getMonth()+1)}/${d.getFullYear()}`;
+const MESES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const brDate=iso=>iso?iso.split('-').reverse().join('/'):'';
+const dateExt=d=>`${d.getDate()} de ${MESES[d.getMonth()]} de ${d.getFullYear()}`;
+function extInt(n){
+  const U=['','um','dois','três','quatro','cinco','seis','sete','oito','nove','dez','onze','doze','treze','catorze','quinze','dezesseis','dezessete','dezoito','dezenove'],D=['','','vinte','trinta','quarenta','cinquenta','sessenta','setenta','oitenta','noventa'],C=['','cento','duzentos','trezentos','quatrocentos','quinhentos','seiscentos','setecentos','oitocentos','novecentos'];
+  const b=x=>{if(!x)return'';if(x===100)return'cem';const a=[];if(x>=100)a.push(C[Math.floor(x/100)]);const m=x%100;if(m)a.push(m<20?U[m]:D[Math.floor(m/10)]+(m%10?' e '+U[m%10]:''));return a.join(' e ')};
+  if(n===0)return'zero';
+  const M=Math.floor(n/1e6),K=Math.floor(n%1e6/1000),u=n%1000,pt=[];
+  if(M)pt.push(b(M)+(M===1?' milhão':' milhões'));if(K)pt.push(K===1?'mil':b(K)+' mil');if(u)pt.push(b(u));
+  return pt.reduce((a,x,i)=>i===0?x:(i===pt.length-1&&(u<100||u%100===0)?a+' e '+x:a+' '+x),'');
 }
-function qSync(){
-  const mon=qMon();
-  if(S.plans.length&&mon.length<2)S.plans=[];
-  if(S.plans.length){const p=S.plans[0];p.svc=mon.map(x=>x.id);p.qty={};mon.forEach(x=>p.qty[x.id]=qy2(x));S.selected=0;delete S._pick;
-    if(p.pct!=null)applyDisc(S,0,p.pct)}
+function extMoney(v){
+  v=Math.round((+v||0)*100)/100;const r=Math.floor(v),c=Math.round((v-r)*100);
+  let t=extInt(r)+(r===1?' real':' reais');if(c)t+=' e '+extInt(c)+(c===1?' centavo':' centavos');return t;
 }
-function qSet(cid,n){
-  n=Math.max(0,Math.min(99,n));const x=S.services.find(z=>z.cid===cid&&z.on!==false);
-  if(n===0){if(x){dropSvc(S,x.id);S.services.splice(S.services.indexOf(x),1)}}
-  else if(x)x.qty=n;
-  else{const c=CAT.services.find(z=>z.id===cid);if(c){const o=newSvc(c);o.qty=n;S.services.push(o)}}
-  qSync();
-}
-function qShow(){
-  document.body.classList.remove('cat','lib','home','rev');document.body.classList.add('quick');
-  S.services.forEach(x=>{if(x.qty==null)x.qty=1});qSync();qRender();window.scrollTo(0,0);
-}
-function qNew(){
-  if(document.body.classList.contains('quick')&&DIRTY&&!confirm('Começar um orçamento novo? O que você não salvou será perdido.'))return;
-  DIRTY=false;S=defaults();if(CAT&&CAT.brand)S.agency=Object.assign({},CAT.brand);curRow=null;STEP=1;QOPEN=new Set([0]);
-  qShow();
-}
-function qRender(){
-  const c=S.client,ag=[];
-  const dl=`<datalist id="qcl">${CLIENTS.map(x=>`<option value="${esc(x.name||x.company)}">${esc([x.company,x.whatsapp].filter(Boolean).join(' · '))}</option>`).join('')}</datalist>`;
-  const grp=GRPS.map((g,gi)=>{
-    const items=CAT.services.filter(x=>grpOf(x)===g);if(!items.length)return '';
-    const n=items.reduce((a,x)=>a+(qSvc(x.id)?1:0),0);
-    return `<details class="qg" data-g="${gi}" ${QOPEN.has(gi)||n?'open':''}><summary>${esc(g)}<em>${n?n+' selecionado'+(n>1?'s':''):items.length}</em></summary>${items.map(x=>{
-      const o=qSvc(x.id),q=o?qy2(o):0;
-      return `<div class="qr ${q?'on':''}"><div class="qn">${esc(x.title)}<small>${x.type==='unico'?'pagamento único':'mensal'}</small></div>
-      ${q?`<input class="qpi" type="number" inputmode="decimal" min="0" step="any" placeholder="R$" value="${+o.price||''}" data-qp="${x.id}" title="Valor unitário nesta proposta">`:''}
-      <div class="qs"><button type="button" data-qa="dec:${x.id}">−</button><b>${q}</b><button type="button" class="pl" data-qa="inc:${x.id}">+</button></div></div>`}).join('')}</details>`}).join('');
-  const cust=S.services.filter(x=>x.on!==false&&!qIsCat(x));
-  const custH=`<details class="qg" data-g="9" ${QOPEN.has(9)||cust.length?'open':''}><summary>Personalizados<em>${cust.length||'+'}</em></summary>${cust.map(x=>`<div class="qr on"><input class="qti" placeholder="Nome do serviço" value="${esc(x.title)}" data-cf="${x.id}:title"><input class="qpi" type="number" inputmode="decimal" min="0" step="any" placeholder="R$" value="${+x.price||''}" data-cf="${x.id}:price">
-    <select data-cf="${x.id}:type"><option value="mensal" ${x.type!=='unico'?'selected':''}>Mensal</option><option value="unico" ${x.type==='unico'?'selected':''}>Único</option></select>
-    <div class="qs"><button type="button" data-qa="cdec:${x.id}">−</button><b>${qy2(x)}</b><button type="button" class="pl" data-qa="cinc:${x.id}">+</button></div><button type="button" class="btn sm ghost" data-qa="crm:${x.id}">✕</button></div>`).join('')}
-    <div class="qr"><button type="button" class="btn sm" data-qa="cadd">+ Serviço personalizado</button></div></details>`;
-  const mon=qMon(),p=S.plans[0];let combo='';
-  if(mon.length>=2){
-    if(!p)combo=`<div class="qc"><h3>3 · Combo</h3><p class="ws" style="margin:0 0 10px">Você tem ${mon.length} serviços mensais. Quer juntar em um combo com desconto e contrato mínimo?</p><button class="btn pri" type="button" data-qa="combo">+ Montar combo</button></div>`;
-    else combo=`<div class="qc"><div class="qtop"><h3 style="margin:0">3 · Combo</h3><button class="btn sm ghost" type="button" data-qa="nocombo">Remover combo</button></div>
-      <label class="f"><span>Nome do combo</span><input data-cb="name" value="${esc(p.name)}"></label>
-      <div class="f"><span>Desconto</span></div><div class="qdc">${[0,10,15,20].map(v=>`<button type="button" data-qa="disc:${v}" class="${p.pct!=null&&Math.round(p.pct)===v?'on':''}">${v?'−'+v+'%':'Sem desconto'}</button>`).join('')}</div>
-      <div class="two"><label class="f"><span>Preço do combo (R$/mês)</span><input type="number" inputmode="decimal" min="0" step="any" data-cb="price" value="${+p.price||''}"></label>
-      <label class="f"><span>Contrato mínimo (meses)</span><input type="number" inputmode="numeric" min="0" data-cb="months" value="${+p.months||0}"></label></div>
-      <div class="qci" id="qci"></div></div>`;
+const money2=v=>(+v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+
+/* proposta do cliente (novo modelo) */
+function renderNew(d){
+  const a=d.agency,t=totals(d),selI=d._pick??d.selected,who=[d.client.name,d.client.company].filter(Boolean).join(' · ')||'Seu cliente';
+  const months=Math.max(0,...d.plans.map(p=>+p.months||0));
+  let body='';
+  if(d.mode==='combo'){
+    body=`<section class="sec rv"><h2>Escolha o seu <em>combo</em></h2><p class="sub">${months?`Combos com contrato de permanência mínima de ${months} meses`:'Combos pensados para cada fase do negócio'}</p>
+    <div class="grid g3" style="padding-top:12px">${d.plans.map((p,i)=>{const sv=(+p.avulso||0)-(+p.price||0);return `<div class="plan ${i===selI?'rec':''}" data-pick="${i}">${i===1?'<span class="badge">Mais escolhido</span>':''}
+      <h3>${esc(p.name)}</h3>${sv>0?`<div style="text-decoration:line-through;color:var(--mut);font-size:14px">de ${brl(p.avulso)}/mês</div>`:''}<div class="price">${brl(p.price)}<small> /mês</small></div>
+      ${+p.months>0?`<div class="mn">Contrato mínimo de ${+p.months} meses</div>`:''}
+      ${sv>0?`<div class="save">Economia de ${brl(sv)}/mês</div>`:''}
+      <div class="sel">✓ Selecionado</div><ul>${lines(p.items).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${p.verba?`<div class="mn" style="margin-top:10px">${esc(p.verba)}</div>`:''}</div>`}).join('')}</div></section>
+    ${t.sel?`<section class="sec rv"><h2>Seu <em>investimento</em></h2><p class="sub">Resumo do combo selecionado</p><table><tr><td>Combo ${esc(t.sel.name)}</td><td>${brl(t.sel.price)}/mês</td></tr><tr class="tot"><td>Total mensal</td><td>${brl(t.sel.price)}</td></tr></table>
+    ${+t.sel.months>0?`<div class="note">Contrato de permanência mínima de ${+t.sel.months} meses. Valor total do contrato: <b>${brl(t.sel.price*t.sel.months)}</b>.</div>`:''}</section>`:''}`;
+  }else{
+    const sv=d.services.filter(x=>x.on&&(x.title||'').trim());
+    body=`<section class="sec rv"><h2>O que vamos <em>entregar</em></h2><p class="sub">Serviços e investimento</p><table>
+      ${sv.map(x=>`<tr><td>${qn(x)>1?qn(x)+'× ':''}${esc(x.title)}</td><td>${brl((+x.price||0)*qn(x))}</td></tr>`).join('')}
+      <tr class="tot"><td>Total</td><td>${brl(t.u)}</td></tr></table><div class="note">Serviços contratados avulsamente, com pagamento único.</div></section>`;
   }
-  $('#qbody').style.setProperty('--ac',(S.agency.color||'#1f5eff'));
-  $('#qbody').innerHTML=`<div class="qtop"><span class="wk">Orçamento rápido</span><span><button class="btn sm ghost" type="button" data-qa="prev">👁 Prévia</button> <button class="btn sm ghost" type="button" data-qa="adv">Avançado</button></span></div>
-  <div class="qc"><h3>1 · Cliente</h3>${dl}
-    <label class="f"><span>Nome</span><input list="qcl" data-qc="name" value="${esc(c.name)}" autocomplete="off" placeholder="Digite ou escolha um cliente salvo"></label>
-    <div class="two"><label class="f"><span>Empresa</span><input data-qc="company" value="${esc(c.company)}"></label><label class="f"><span>WhatsApp</span><input data-qc="whatsapp" inputmode="tel" value="${esc(c.whatsapp||'')}" placeholder="(62) 99999-9999"></label></div></div>
-  <div class="qc"><h3>2 · Serviços</h3>${grp}${custH}</div>${combo}`;
-  qUpd();
+  const pay=a.pixKey?`<section class="sec rv"><h2>Forma de <em>pagamento</em></h2><p class="sub">Pague via Pix, de forma rápida e segura</p>
+    <div class="paybox"><div class="pk"><small>Chave Pix${a.pixType?' · '+esc(a.pixType):''}</small><b>${esc(a.pixKey)}</b>${a.pixName?`<span>Favorecido: ${esc(a.pixName)}</span>`:''}</div><button type="button" class="pcopy" data-copy="${esc(a.pixKey)}">Copiar chave Pix</button></div>
+    ${a.payNote?`<div class="note">${esc(a.payNote)}</div>`:''}</section>`:'';
+  return `<section class="cover rv">
+    <div class="brand">${a.logo?`<img src="${esc(a.logo)}" alt="">`:''}${!a.logo||a.name?`<span>${esc(a.name)}</span>`:''}</div>
+    <div><span class="tag">Proposta comercial</span><h1>${esc(d.title)}</h1><p>Preparada para <b>${esc(who)}</b></p></div>
+    <div class="meta"><div><b>Data</b>${esc(d.date)}</div><div><b>Validade</b>${esc(d.validity)} dias</div>${a.site?`<div><b>Site</b>${esc(a.site)}</div>`:''}</div>
+    <div class="hint">Role para ver ↓</div></section>
+  ${d.intro?`<section class="sec rv"><h2>Sobre esta <em>proposta</em></h2><p class="sub">Entendemos o seu momento</p><p class="intro">${esc(d.intro)}</p></section>`:''}
+  ${body}${pay}
+  ${lines(d.steps).length?`<section class="sec rv"><div><h2>Próximos <em>passos</em></h2><ol class="steps">${lines(d.steps).map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div></section>`:''}
+  <section class="cta rv"><h2>${esc(d.ctaTitle)}</h2><p>${esc(d.ctaText)}</p>
+    <a class="big" href="${waLink(d)}" target="_blank" rel="noopener">${esc(d.ctaBtn)}</a>
+    <div class="ct">${esc(a.name)}${a.whatsapp?`<br>WhatsApp: ${esc(a.whatsapp)}`:''}${a.email?`<br>${esc(a.email)}`:''}${a.site?`<br>${esc(a.site)}`:''}</div></section>`;
 }
-function qUpd(){
-  const t=totals(S);let sv=0;
-  if(t.sel){const ci=comboInfo(t.sel,S.services.filter(x=>x.on!==false));sv=ci.save;const e=$('#qci');if(e)e.innerHTML=cinfoHTML(ci)}
-  $('#qbar').innerHTML=`<div class="qt"><div><small>Mensal</small><b>${brl(t.mt)}</b></div>${t.u>0?`<div><small>Único</small><b>${brl(t.u)}</b></div>`:''}${sv>0?`<div class="g"><small>Economia</small><b>${brl(sv)}/mês</b></div>`:''}</div><button class="btn pri" type="button" data-qa="gen">Gerar link e mensagem</button>`;
+
+/* ---------- editor ---------- */
+let ESAVING=false,EPEND=false,ETM=null,ERETRY=null,EOFF=false;
+const newCombos=()=>CAT.combos.map(c=>Object.assign({},c,{id:uid()}));
+function eNorm(){
+  S.mode=S.mode||'combo';
+  S.client=Object.assign({name:'',company:'',whatsapp:'',doc:'',address:''},S.client||{});
+  S.contract=Object.assign({firstDue:'',plan:null},S.contract||{});
+  if(S.mode==='combo'&&!S.plans.length)S.plans=newCombos();
+  if(S.selected==null||S.selected>=S.plans.length)S.selected=1;
+  if(!S.services.length)S.services=[eBlank()];
 }
-async function qGen(){
-  if(!(S.client.name||S.client.company).trim()){toast('Informe o nome do cliente',true);return}
-  if(!qOn().length){toast('Selecione ao menos um serviço',true);return}
-  const emp=qOn().find(x=>!(x.title||'').trim());if(emp){toast('Preencha o nome do serviço personalizado',true);return}
-  qSync();S.agency=Object.assign({},CAT.brand||S.agency);
-  if(!S.title||/^Proposta/.test(S.title)||S.title==='')S.title='Proposta para '+(S.client.company||S.client.name);
-  S.services=S.services.filter(x=>x.on!==false||x.cid);
+const eBlank=()=>({id:uid(),on:true,title:'',desc:'',price:0,qty:1,type:'unico'});
+function eNew(){
+  if(document.body.classList.contains('edit')&&DIRTY&&!confirm('Começar uma proposta nova? A atual já está salva.')){}
+  S=defaults();S.mode='combo';S.agency=Object.assign({},CAT.brand);S.plans=newCombos();S.selected=1;S.services=[eBlank()];
+  curRow=null;DIRTY=false;eShow();
+}
+function eShow(){
+  eNorm();
+  const bc=document.body.classList;bc.remove('cat','lib','home','rev','cli');bc.add('edit');
+  $('#dlsug').innerHTML=SUG.map(x=>`<option value="${esc(x)}">`).join('');
+  $('#dlcli').innerHTML=CLIENTS.map(x=>`<option value="${esc(x.name||x.company)}">${esc(x.company||'')}</option>`).join('');
+  eRender();window.scrollTo(0,0);
+}
+const ew=p=>{const v=(+p.avulso||0)-(+p.price||0);return (+p.price>0&&+p.avulso>0)?(v>0?`Economia de ${brl(v)}/mês`:'O combo precisa ser mais barato que o avulso'):'Informe o preço e o valor se fosse avulso'};
+const ewc=p=>(+p.price>0&&+p.avulso>+p.price)?'ewarn':'ewarn bad';
+const EI=(l,p,v,t='text',x='')=>`<label class="f"><span>${l}</span><input type="${t}" ${t==='number'?'step="any" inputmode="decimal" min="0"':''} data-ep="${p}" value="${t==='number'&&!v?'':esc(v)}" ${x}></label>`;
+function eRender(){
+  const c=S.client;
+  const combos=S.plans.map((p,i)=>`<div class="ecd ${i===S.selected?'rec':''}"><h4>${esc(p.name)||'Combo'}</h4>
+    ${EI('Nome','plans.'+i+'.name',p.name)}
+    <div class="two">${EI('Preço (R$/mês)','plans.'+i+'.price',p.price,'number')}${EI('Valor se fosse avulso','plans.'+i+'.avulso',p.avulso,'number')}</div>
+    <div class="ewarn ${ewc(p).replace('ewarn','').trim()}" data-w="${i}">${ew(p)}</div>
+    <div class="two" style="margin-top:8px">${EI('Contrato mínimo (meses)','plans.'+i+'.months',p.months,'number')}<label class="f"><span>Destaque</span><button type="button" class="btn sm ${i===S.selected?'pri':'ghost'}" data-ea="rec:${i}">${i===S.selected?'Mais escolhido':'Marcar'}</button></label></div>
+    <label class="f"><span>O que está incluso (uma linha por item)</span><textarea class="ag" rows="6" data-ep="plans.${i}.items">${esc(p.items)}</textarea></label>
+    ${EI('Verba de anúncios (texto)','plans.'+i+'.verba',p.verba)}</div>`).join('');
+  const rows=S.services.map((x,i)=>`<div class="er"><input class="eti" list="dlsug" placeholder="Serviço" data-ep="services.${i}.title" value="${esc(x.title)}">
+    <div class="qs"><button type="button" data-ea="qd:${i}">−</button><b>${qn(x)}</b><button type="button" class="pl" data-ea="qi:${i}">+</button></div>
+    <input class="epi" type="number" step="any" inputmode="decimal" min="0" placeholder="R$" data-ep="services.${i}.price" value="${+x.price||''}"><button type="button" class="btn sm ghost" data-ea="rm:${i}" aria-label="Remover">✕</button></div>`).join('');
+  $('#ebody').style.setProperty('--ac',S.agency.color||'#1f5eff');
+  $('#ebody').innerHTML=`<div class="etop"><h2 class="wt" style="margin:0">${curRow?'Editar proposta':'Nova proposta'}</h2><span class="esv" id="esv"></span></div>
+  <div class="qc"><h3>Cliente</h3>
+    <label class="f"><span>Nome</span><input list="dlcli" data-ep="client.name" value="${esc(c.name)}" autocomplete="off" placeholder="Digite ou escolha um cliente salvo"></label>
+    <div class="two">${EI('Empresa','client.company',c.company)}${EI('WhatsApp','client.whatsapp',c.whatsapp,'text','inputmode="tel"')}</div>
+    <div class="two">${EI('CNPJ ou CPF (para o contrato)','client.doc',c.doc)}${EI('Endereço completo (para o contrato)','client.address',c.address)}</div></div>
+  <div class="qc"><h3>Tipo de proposta</h3><div class="eseg"><button type="button" data-ea="mode:avulso" class="${S.mode==='avulso'?'on':''}">Avulso</button><button type="button" data-ea="mode:combo" class="${S.mode==='combo'?'on':''}">Combo</button></div>
+    ${S.mode==='combo'?`<p class="ws" style="margin:0 0 10px">O cliente escolhe entre as 3 opções pelo link. Ajuste o que precisar para este cliente.</p><div class="ecb">${combos}</div>`
+    :`<p class="ws" style="margin:0 0 6px">Cada serviço é cobrado uma vez. Digite o que quiser e o sistema soma.</p>${rows}<div style="padding-top:10px"><button type="button" class="btn sm" data-ea="add">+ Adicionar serviço</button></div><div class="etot"><span>Total</span><span id="etot"></span></div>`}</div>
+  <div class="qc"><h3>Dados do contrato</h3>${EI('Primeiro vencimento','contract.firstDue',S.contract.firstDue,'date')}<p class="ws" style="margin:0">O início e o fim da vigência são calculados sozinhos pelos meses do combo.</p></div>`;
+  $('#ebar').innerHTML=`<button class="btn ghost" type="button" data-eb="prev">Prévia</button><button class="btn ghost" type="button" data-eb="pdf">PDF</button><button class="btn" type="button" data-eb="save">Salvar</button><button class="btn pri" type="button" data-eb="gen">Gerar link e mensagem</button>`;
+  growAll();eUpdate();eStatus();
+}
+function eUpdate(){
+  const t=document.getElementById('etot');if(t)t.textContent=brl(totals(S).u);
+  document.querySelectorAll('[data-w]').forEach(el=>{const p=S.plans[+el.dataset.w];if(!p)return;el.textContent=ew(p);el.className=ewc(p)});
+}
+function eStatus(st){
+  const el=document.getElementById('esv');if(!el)return;
+  const m={saved:['Salvo agora','esv'],saving:['Salvando…','esv w'],off:['Sem conexão, salvo no aparelho','esv e'],need:['Digite o nome do cliente para salvar','esv w']};
+  const k=st||(EOFF?'off':(curRow&&!DIRTY?'saved':(DIRTY?'saving':'need')));const v=m[k]||m.need;el.textContent=v[0];el.className=v[1];
+}
+function eChanged(){
+  DIRTY=true;try{localStorage.setItem('dp_draft',JSON.stringify({S,id:curRow&&curRow.id}))}catch(e){}
+  eStatus('saving');clearTimeout(ETM);ETM=setTimeout(eSaveNow,1000);
+}
+async function eSaveNow(){
+  clearTimeout(ETM);
+  if(!(S.client.name||S.client.company||'').trim()){eStatus('need');return null}
+  if(ESAVING){EPEND=true;return null}
+  ESAVING=true;
   try{
-    const nm=(S.client.name||'').trim().toLowerCase(),cp=(S.client.company||'').trim().toLowerCase();
-    const ex=CLIENTS.find(x=>(x.name||'').trim().toLowerCase()===nm&&(x.company||'').trim().toLowerCase()===cp);
-    if(ex){if((ex.whatsapp||'')!==(S.client.whatsapp||'')){ex.whatsapp=S.client.whatsapp||'';await sb.from('clients').update({whatsapp:ex.whatsapp}).eq('id',ex.id)}}
-    else{const {data}=await sb.from('clients').insert({name:S.client.name,company:S.client.company,whatsapp:S.client.whatsapp||''}).select().single();if(data)CLIENTS.push(data)}
-  }catch(e){}
-  await $('#bLink').onclick();
+    if(!S.title||/^Proposta para /.test(S.title))S.title='Proposta para '+(S.client.company||S.client.name);
+    const row={title:S.title,client:S.client.company||S.client.name||'',data:S,updated_at:new Date().toISOString()};
+    const q=curRow?sb.from('proposals').update(row).eq('id',curRow.id):sb.from('proposals').insert(row);
+    const {data,error}=await q.select('id,public_id').single();
+    if(error)throw error;
+    curRow=data;DIRTY=EPEND;EOFF=false;clearTimeout(ERETRY);eStatus();
+    eSyncClient();
+    return data;
+  }catch(e){
+    EOFF=true;eStatus('off');clearTimeout(ERETRY);ERETRY=setTimeout(()=>eSaveNow(),8000);return null;
+  }finally{ESAVING=false;if(EPEND){EPEND=false;ETM=setTimeout(eSaveNow,300)}}
 }
-$('#quick').addEventListener('input',e=>{
-  const el=e.target;DIRTY=true;
-  if(el.dataset.qc){S.client[el.dataset.qc]=el.value;return}
-  if(el.dataset.qp){const x=qSvc(el.dataset.qp);if(x){x.price=+el.value||0;qSync();qUpd()}return}
-  if(el.dataset.cf){const [id,f]=el.dataset.cf.split(':');const x=S.services.find(z=>z.id===id);if(x){if(f==='price')x.price=+el.value||0;else x[f]=el.value;qSync();qUpd()}return}
-  if(el.dataset.cb){const p=S.plans[0];if(!p)return;const f=el.dataset.cb;
-    if(f==='price'){p.price=+el.value||0;priceEdited(S,0)}else if(f==='months')p.months=Math.max(0,Math.round(+el.value)||0);else p.name=el.value;qUpd()}
+window.addEventListener('online',()=>{if(DIRTY&&document.body.classList.contains('edit'))eSaveNow()});
+window.addEventListener('beforeunload',e=>{if(DIRTY&&document.body.classList.contains('edit')&&EOFF){e.preventDefault();e.returnValue=''}});
+let CSYNC=Promise.resolve();
+function eSyncClient(){CSYNC=CSYNC.then(eSyncClient2);return CSYNC}
+async function eSyncClient2(){
+  try{
+    const c=S.client,nm=(c.name||'').trim().toLowerCase(),cp=(c.company||'').trim().toLowerCase();if(!nm&&!cp)return;
+    let ex=CLIENTS.find(x=>(c.cid&&x.id===c.cid)||((x.name||'').trim().toLowerCase()===nm&&(x.company||'').trim().toLowerCase()===cp));
+    const f={name:c.name||'',company:c.company||'',whatsapp:c.whatsapp||'',doc:c.doc||'',address:c.address||''};
+    if(ex){if(Object.keys(f).some(k=>(ex[k]||'')!==f[k])){Object.assign(ex,f);await sb.from('clients').update(f).eq('id',ex.id)}c.cid=ex.id}
+    else{const {data}=await sb.from('clients').insert(f).select().single();if(data){CLIENTS.push(data);c.cid=data.id}}
+  }catch(e){}
+}
+function eValid(){
+  if(!(S.client.name||S.client.company||'').trim())return 'Informe o nome do cliente';
+  if(S.mode==='combo'){for(const p of S.plans){if(!(+p.price>0))return `Informe o preço do combo ${p.name}`;if(!(+p.avulso>0))return `Informe o valor se fosse avulso do combo ${p.name}`;if(+p.price>=+p.avulso)return `O combo ${p.name} precisa ser mais barato que o avulso`}}
+  else{const l=S.services.filter(x=>(x.title||'').trim());if(!l.length)return 'Adicione ao menos um serviço';if(l.some(x=>!(+x.price>0)))return 'Informe o valor de todos os serviços'}
+  return '';
+}
+$('#ebody').addEventListener('input',e=>{
+  const el=e.target,p=el.dataset.ep;if(!p)return;
+  let v=el.value;if(el.type==='number')v=v===''?0:+v;
+  setPath(S,p,v);if(el.tagName==='TEXTAREA')grow(el);
+  if(/^services\.\d+$/.test(p.replace(/\.(title|price)$/,'')))S.services.forEach(x=>{x.on=true});
+  eUpdate();eChanged();
 });
-$('#quick').addEventListener('change',e=>{
-  const el=e.target;
-  if(el.dataset.qc==='name'){const m=CLIENTS.find(x=>(x.name||'').toLowerCase()===el.value.trim().toLowerCase());
-    if(m){S.client.company=m.company||'';S.client.whatsapp=m.whatsapp||'';qRender()}}
-  if(el.dataset.cf&&el.dataset.cf.endsWith(':type')){qRender()}
+$('#ebody').addEventListener('change',e=>{
+  const el=e.target;if(el.dataset.ep!=='client.name')return;
+  const m=CLIENTS.find(x=>(x.name||'').toLowerCase()===el.value.trim().toLowerCase());
+  if(m){S.client=Object.assign(S.client,{name:m.name||'',company:m.company||'',whatsapp:m.whatsapp||'',doc:m.doc||'',address:m.address||'',cid:m.id});eRender();eChanged()}
 });
-$('#quick').addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.g!=null){const g=+d.dataset.g;d.open?QOPEN.add(g):QOPEN.delete(g)}},true);
-$('#quick').addEventListener('click',async e=>{
-  const b=e.target.closest('[data-qa]');if(!b)return;const [a,k]=b.dataset.qa.split(':');DIRTY=true;
-  const cx=()=>S.services.find(z=>z.id===k);
-  if(a==='inc'){qSet(k,(qSvc(k)?qy2(qSvc(k)):0)+1);qRender()}
-  else if(a==='dec'){qSet(k,(qSvc(k)?qy2(qSvc(k)):0)-1);qRender()}
-  else if(a==='cadd'){S.services.push({id:uid(),on:true,title:'',desc:'',price:0,type:'mensal',qty:1});qSync();qRender()}
-  else if(a==='cinc'){const x=cx();if(x){x.qty=Math.min(99,qy2(x)+1);qSync();qRender()}}
-  else if(a==='cdec'){const x=cx();if(x){x.qty=Math.max(1,qy2(x)-1);qSync();qRender()}}
-  else if(a==='crm'){const x=cx();if(x){dropSvc(S,x.id);S.services.splice(S.services.indexOf(x),1);qSync();qRender()}}
-  else if(a==='combo'){const mon=qMon();S.plans=[{id:uid(),name:'Combo '+(S.client.company||'completo'),price:0,months:3,svc:mon.map(x=>x.id),qty:{},pct:0,items:''}];S.selected=0;qSync();qRender()}
-  else if(a==='nocombo'){S.plans=[];qRender()}
-  else if(a==='disc'){const p=S.plans[0];if(p){p.pct=+k;applyDisc(S,0,+k);qRender()}}
-  else if(a==='adv'){document.body.classList.remove('quick');STEP=1;buildForm();paint();window.scrollTo(0,0)}
-  else if(a==='prev'){qSync();document.body.classList.remove('quick');STEP=5;buildForm();paint();window.scrollTo(0,0)}
-  else if(a==='gen'){b.disabled=true;try{await qGen()}finally{b.disabled=false}}
+$('#ebody').addEventListener('click',e=>{
+  const b=e.target.closest('[data-ea]');if(!b)return;const [a,k]=b.dataset.ea.split(':'),i=+k;
+  if(a==='mode'){S.mode=k;if(k==='combo'&&!S.plans.length)S.plans=newCombos();if(k==='avulso'&&!S.services.length)S.services=[eBlank()]}
+  else if(a==='rec')S.selected=i;
+  else if(a==='add')S.services.push(eBlank());
+  else if(a==='rm'){S.services.splice(i,1);if(!S.services.length)S.services=[eBlank()]}
+  else if(a==='qi')S.services[i].qty=Math.min(99,qn(S.services[i])+1);
+  else if(a==='qd')S.services[i].qty=Math.max(1,qn(S.services[i])-1);
+  eRender();eChanged();
 });
+$('#ebar').addEventListener('click',async e=>{
+  const b=e.target.closest('[data-eb]');if(!b)return;const a=b.dataset.eb;
+  if(a==='prev')return showPv(S,false);
+  if(a==='pdf')return showPv(S,true);
+  if(a==='save'){const r=await eSaveNow();return toast(r?'Proposta salva ✓':'Digite o nome do cliente',!r)}
+  if(a==='gen'){
+    const er=eValid();if(er)return toast(er,true);
+    b.disabled=true;try{for(let n=0;n<30&&ESAVING;n++)await new Promise(r=>setTimeout(r,100));const r=await eSaveNow();if(!r&&!curRow)return;await $('#bLink').onclick()}finally{b.disabled=false}
+  }
+});
+$('#fab').onclick=()=>eNew();
+
+/* ---------- prévia (janela) ---------- */
+function showPv(d,print){
+  const el=$('#pvdoc');el.style.setProperty('--a',d.agency.color||'#1f5eff');
+  d=Object.assign(defaults(),d);el.innerHTML=renderDoc(d);el.querySelectorAll('.rv').forEach(x=>x.classList.add('in'));
+  $('#pv').classList.add('on');
+  if(print)pvPrint();
+}
+function pvPrint(){document.body.classList.add('pdfpv');setTimeout(()=>{window.print();setTimeout(()=>document.body.classList.remove('pdfpv'),800)},150)}
+$('#pvX').onclick=()=>$('#pv').classList.remove('on');
+$('#pvPdf').onclick=pvPrint;
+
+/* ---------- painel de propostas ---------- */
+const PLU={rascunho:'Abertas',enviada:'Encaminhadas',visualizada:'Em análise',aceita:'Fechadas',recusada:'Canceladas'};
+function drawLib(){
+  const q=($('#libq').value||'').toLowerCase();
+  const keys=Object.keys(STN),cnt={};keys.forEach(k=>cnt[k]=LIB.filter(r=>stOf(r)===k).length);
+  const L=LIB.filter(r=>((r.client||'')+' '+(r.title||'')).toLowerCase().includes(q)&&(LF==='todas'||stOf(r)===LF));
+  $('#lstat').innerHTML='';
+  $('#lflt').className='stg';
+  $('#lflt').innerHTML=keys.map(k=>`<button type="button" class="${LF===k?'on':''}" data-lf="${LF===k?'todas':k}"><b>${cnt[k]}</b><small>${PLU[k]}</small></button>`).join('');
+  $('#libsub').textContent=LIB.length?'Toque em um status para filtrar. O lápis edita, a fatura mostra a prévia.':'Você ainda não tem propostas. Toque no + para criar a primeira.';
+  $('#libgrid').innerHTML=L.length?L.map(r=>{const st=stOf(r),inf=infoOf(r);
+    const val=inf.m>0?brl(inf.m)+'/mês':(inf.u>0?brl(inf.u):'Sem valor');
+    return `<div class="prow"><div class="pi"><b>${esc(r.client||'Sem cliente')}</b><span>${esc(inf.label)} · ${val} · ${r.views||0} ${r.views===1?'visualização':'visualizações'}</span></div>
+    <div class="pa"><select class="stsel" data-ls="${r.id}" aria-label="Status">${keys.map(k=>`<option value="${k}" ${st===k?'selected':''}>${STN[k]}</option>`).join('')}</select>
+    <button class="ib2" type="button" data-lpv="${r.id}" aria-label="Prévia">${ico('invoice')}</button>
+    ${st==='aceita'?`<button class="ib2" type="button" data-lct="${r.id}" aria-label="Contrato">${ico('doc')}</button>`:''}
+    <button class="ib2" type="button" data-lo="${r.id}" aria-label="Editar">${ico('pencil')}</button>
+    <button class="ib2" type="button" data-lc="${r.public_id}" aria-label="Copiar link">${ico('link')}</button>
+    <button class="ib2" type="button" data-ld="${r.id}" aria-label="Duplicar">${ico('copy')}</button>
+    <button class="ib2" type="button" data-lx="${r.id}" aria-label="Excluir">${ico('trash')}</button></div></div>`}).join(''):'<p class="empty">Nenhuma proposta aqui.</p>';
+}
+$('#libgrid').addEventListener('click',e=>{
+  const v=e.target.closest('[data-lpv]'),c=e.target.closest('[data-lct]');
+  if(v){const r=LIB.find(x=>x.id===v.dataset.lpv);if(r)showPv(r.data,false)}
+  if(c){const r=LIB.find(x=>x.id===c.dataset.lct);if(r)openContract(r)}
+});
+$('#libgrid').addEventListener('change',e=>{
+  const el=e.target.closest('[data-ls]');if(!el||el.value!=='aceita')return;
+  const r=LIB.find(x=>x.id===el.dataset.ls);if(r)setTimeout(()=>openContract(r),400);
+});
+
+/* ---------- contrato ---------- */
+let CTROW=null;
+function openContract(r){
+  const d=Object.assign(defaults(),r.data||{});
+  if(!d.mode){toast('O contrato automático vale para propostas criadas no novo formato.',true);return}
+  CTROW=r;renderContract();$('#ct').classList.add('on');
+}
+function buildContract(d){
+  const a=d.agency,R=Object.assign({},RULES,(CAT&&CAT.rules)||{}),c=d.client,miss=[];
+  const V=(x,label)=>{x=(x==null?'':String(x)).trim();if(!x){miss.push(label);return '[preencher]'}return x};
+  const combo=d.mode==='combo',pi=(d.contract&&d.contract.plan!=null)?d.contract.plan:d.selected,pl=combo?(d.plans[pi]||d.plans[0]):null;
+  const total=combo?(+pl.price||0):totals(d).u,months=combo?(+pl.months||0):0;
+  const first=d.contract&&d.contract.firstDue;if(!first)miss.push('Primeiro vencimento');
+  let start=null,end=null;if(first){const [y,m,dd]=first.split('-').map(Number);start=new Date(y,m-1,dd);end=new Date(y,m-1+months,R.dueDay)}
+  const cont=V(a.legalName||a.name,'Razão social da sua empresa'),ccnpj=V(a.cnpj,'CNPJ da sua empresa'),cadr=V(a.address,'Endereço da sua empresa');
+  const cliN=V(c.company||c.name,'Nome do cliente'),cliD=V(c.doc,'CNPJ ou CPF do cliente'),cliA=V(c.address,'Endereço do cliente');
+  const pix=V(a.pixKey,'Chave Pix');
+  const svcLines=combo?lines(pl.items).map(x=>'- '+x):d.services.filter(x=>x.on&&(x.title||'').trim()).map(x=>`- ${qn(x)>1?qn(x)+'× ':''}${x.title}`);
+  const P=[];const H=t=>P.push(['h',t]),Pa=t=>P.push(['p',t]),L=t=>P.push(['l',t]);
+  P.push(['t','CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE MARKETING DIGITAL']);
+  Pa('Pelo presente instrumento particular, e na melhor forma de direito, as partes a seguir qualificadas:');
+  Pa(`${cont}, inscrito no CNPJ n°. ${ccnpj}, com sede em ${cadr}, doravante denominado CONTRATADA e;`);
+  Pa(`${cliN}, inscrito no CNPJ/CPF n°. ${cliD}, com sede/endereço em ${cliA}, doravante denominado CONTRATANTE.`);
+  Pa('Decidem as partes, na melhor forma de direito, celebrar o presente CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE MARKETING DIGITAL, que reger-se-á mediante as cláusulas e condições adiante estipuladas.');
+  H('CLÁUSULA PRIMEIRA - DO OBJETO');
+  Pa('1.1 O presente contrato tem por objeto a prestação de serviços profissionais especializados em marketing digital por parte da CONTRATADA, conforme os serviços descritos na Cláusula Quinta, de acordo com os termos e condições detalhados neste contrato.');
+  H('CLÁUSULA SEGUNDA – DAS ETAPAS DO PROJETO E DOCUMENTOS A SEREM ENTREGUES');
+  Pa('2.1 A CONTRATANTE deverá encaminhar à CONTRATADA, via e-mail/whatsapp, o número de identificação da sua Conta de Anúncios, o link da sua Página do “Facebook”, o “Login” e Senha de seu perfil no “Instagram e TikTok”. Após confirmar o recebimento, a CONTRATADA deverá, no prazo de 72 (setenta e duas) horas úteis, proceder com a solicitação de novos dados e documentos, caso seja necessário;');
+  Pa('2.1.1 A CONTRATANTE é única e exclusivamente responsável por todo material fornecido à CONTRATADA, sendo a única legitimada a figurar no polo passivo de eventuais ações interpostas por terceiros;');
+  Pa('2.1.2 A CONTRATANTE deverá fornecer as informações e materiais necessários à realização do serviço no período de tempo máximo de 72 (setenta e duas) horas úteis após a solicitação;');
+  Pa('2.2 Após recebidos os documentos solicitados pela CONTRATANTE, serão enviados via e-mail/whatsapp os Boletos ou o Pix copia e cola referentes ao pagamento da Taxa de Serviço, com os valores estabelecidos nos itens 6.1 e 6.2 da Cláusula Sexta;');
+  Pa('2.3 Após efetuado o pagamento e o recebimento de toda documentação e informações para a prestação do serviço, a CONTRATADA terá o período de 3 (três) dias úteis para o início da prestação dos serviços acordados;');
+  H('CLÁUSULA TERCEIRA - OBRIGAÇÕES DA CONTRATANTE');
+  Pa('3.1 A CONTRATANTE deverá fornecer à CONTRATADA todas as informações necessárias à realização do serviço, incluindo os dados da empresa, arquivos, senhas, acesso a áreas restritas e os itens da Cláusula 2.1, os quais devem ser encaminhados via e-mail/whatsapp (como arquivo) dentro de um período de tempo máximo de 72 (setenta e duas) horas úteis para evitar atrasos ou interrupções dos prazos estabelecidos no cronograma, devendo especificar os detalhes necessários à perfeita consecução do mesmo;');
+  Pa('3.2 A CONTRATANTE é obrigada ainda a disponibilizar à CONTRATADA todo o material necessário para a elaboração do conteúdo dos posts, com antecedência de 72 (setenta e duas) horas úteis;');
+  Pa('3.2.1 A CONTRATADA se reserva no direito de alterar os criativos, incluindo textos, imagens e vídeos (enviados pelo cliente), caso seja necessário, para o cumprimento das diretrizes estabelecidas pela plataforma;');
+  Pa('3.2.2 A CONTRATADA se reserva no direito de alterar os criativos, incluindo textos, imagens e vídeos, caso estejam contrários à Lei, criando apenas criativos dentro das normas previstas no Código Brasileiro de Autorregulamentação Publicitária (CONAR) e no Código de Defesa do Consumidor;');
+  Pa('3.2.3 A CONTRATADA se reserva no direito de efetuar pequenas alterações nos materiais, inclusive os textos, para aperfeiçoar os conteúdos continuamente;');
+  Pa('3.2.4 Após as alterações dos criativos serem confirmadas por ambas as partes, não poderão ser solicitadas novas alterações após os criativos serem publicados, pois prejudicaria drasticamente a otimização e os resultados dos mesmos.');
+  Pa('3.3 A CONTRATANTE é livre para sugerir todo e qualquer conteúdo informativo para a criação dos posts de seus produtos ou serviços, sendo ela integralmente responsável pelos atos provenientes destas informações, respondendo civil e criminalmente por atos contrários à lei, propaganda enganosa, atos obscenos e violação de direitos autorais;');
+  Pa('3.4 A CONTRATANTE tem total liberdade para solicitar alterações nos materiais dos criativos, incluindo os textos, imagens e vídeos. Após solicitadas, as alterações serão analisadas e publicadas se estiverem de acordo com as diretrizes da plataforma;');
+  Pa('3.5 A CONTRATANTE deverá responder todas as informações solicitadas necessárias à realização do serviço deste contrato;');
+  Pa('3.6 A CONTRATANTE deverá efetuar o pagamento na forma e condições estabelecidas na Cláusula Sexta deste instrumento.');
+  H('CLÁUSULA QUARTA - OBRIGAÇÕES DA CONTRATADA');
+  Pa('4.1 A CONTRATADA deverá realizar e cumprir os serviços solicitados pela CONTRATANTE conforme a descrição do objeto do contrato;');
+  Pa('4.2 A CONTRATADA tem total propriedade e responsabilidade pela criação, administração e gerenciamento dos criativos, conforme a Cláusula 11.1 dos Direitos Autorais, sendo VEDADO à CONTRATANTE qualquer alteração nas mesmas. Qualquer alteração nos criativos por parte da CONTRATANTE sem a permissão da CONTRATADA resultará em infringimento deste contrato e será passível de anulação do mesmo;');
+  Pa('4.3 A CONTRATADA se obriga a manter absoluto sigilo sobre as operações, dados, estratégias, materiais, informações e documentos da CONTRATANTE, mesmo após a conclusão dos serviços ou do término da relação contratual;');
+  Pa('4.4 Os contratos, informações, dados, materiais e documentos inerentes à CONTRATANTE ou a seus clientes deverão ser utilizados, pela CONTRATADA, por seus funcionários ou contratados, estritamente para cumprimento dos serviços solicitados pela CONTRATANTE, sendo VEDADA a comercialização ou utilização para outros fins;');
+  Pa('4.5 Será de responsabilidade da CONTRATADA todo o ônus trabalhista ou tributário referente aos funcionários utilizados para a prestação do serviço objeto deste instrumento, ficando a CONTRATANTE isenta de qualquer obrigação em relação a eles;');
+  Pa('4.6 Será de responsabilidade da CONTRATADA respeitar a legislação vigente aplicável à atividade publicitária, criando anúncios dentro das normas previstas no Código Brasileiro de Autorregulamentação Publicitária (CONAR) e no Código de Defesa do Consumidor.');
+  Pa('A CONTRATADA não se responsabiliza:');
+  Pa('4.7 Pelo mau funcionamento de serviço ou ferramentas de terceiros, compatibilidade entre navegadores de internet, plataformas de anúncios, ferramentas de busca, ou outros serviços que gerem qualquer tipo de perda ou falta de disponibilidade do serviço prestado à CONTRATANTE;');
+  Pa('4.8 Por eventuais mudanças nas diretrizes das plataformas;');
+  Pa('4.9 Uma vez que a CONTRATANTE é responsável pelo conteúdo dos materiais dos criativos, a CONTRATADA não se responsabiliza se o texto, imagem ou vídeo for ilegal ou transgredir direitos de terceiros.');
+  H('CLÁUSULA QUINTA - DOS SERVIÇOS');
+  Pa(`5.1 A CONTRATADA atuará na prestação dos serviços especificamente descritos a seguir${combo?` (combo ${pl.name})`:''}:`);
+  svcLines.forEach(x=>L(x));
+  Pa('5.2 O acompanhamento do desempenho de cada post, assegurando a melhor performance dos públicos e/ou dos mercados objetivados;');
+  Pa('5.3 Quando não recebido o material necessário para uso no desenvolvimento dos criativos de marketing pela CONTRATANTE, a CONTRATADA utilizará imagens ou vídeos de domínio público.');
+  H('CLÁUSULA SEXTA – DO PREÇO E DAS CONDIÇÕES DE PAGAMENTO');
+  const pixTxt=`via Pix para ${cont}${a.bank?', '+a.bank:''}, CHAVE PIX ${a.pixType?a.pixType+' ':''}${pix}`;
+  if(combo){
+    Pa(`6.1 Pelos serviços contratados, a CONTRATANTE remunerará a CONTRATADA com o valor mensal de ${money2(total)} (${extMoney(total)}) mensais referente à Taxa de Prestação de Serviços, que deverá ser paga ${pixTxt};`);
+    Pa(`6.2 A primeira parcela do valor indicado no item 6.1 terá vencimento em ${first?brDate(first):'[preencher]'}, e as demais, todo dia ${R.dueDay} dos meses subsequentes, devendo ser pagas via Pix para a conta da CONTRATADA;`);
+  }else{
+    Pa(`6.1 Pelos serviços contratados, a CONTRATANTE remunerará a CONTRATADA com o valor total de ${money2(total)} (${extMoney(total)}), referente à Taxa de Prestação de Serviços, que deverá ser paga em parcela única ${pixTxt};`);
+    Pa(`6.2 O valor indicado no item 6.1 terá vencimento em ${first?brDate(first):'[preencher]'}, devendo ser pago via Pix para a conta da CONTRATADA;`);
+  }
+  Pa(`6.3 O atraso no pagamento das quantias devidas implicará a incidência de multa moratória equivalente a ${R.multa}% (${extInt(+R.multa)} por cento) do valor devido e não pago, acrescido de juros de mora de ${R.juros}% (${extInt(+R.juros)} por cento) ao mês, pro rata dies, e correção monetária pelo IGPM/FGV até a data do efetivo pagamento;`);
+  Pa('6.4 Não confirmado o pagamento das quantias devidas em até 3 (três) dias úteis, o serviço será interrompido até que a CONTRATANTE efetue o pagamento;');
+  Pa('6.5 Fica assegurado à CONTRATANTE o direito de rescindir o contrato se, decorridos 30 (trinta) dias da assinatura do contrato, não ocorrer por parte da CONTRATADA a prestação dos serviços neste instrumento citados;');
+  Pa('6.6 A CONTRATANTE fica ciente que a CONTRATADA somente realizará os serviços que constam neste contrato, sendo qualquer pedido de serviço adicional cobrado separadamente, mediante a prévia autorização da CONTRATANTE. Também todo o material, desde posts ou qualquer outro da lista de serviços, deve ser enviado antecipadamente pela CONTRATANTE.');
+  if(combo&&(pl.verba||'').trim())Pa(`6.7 A verba de anúncios é de responsabilidade exclusiva da CONTRATANTE e paga diretamente à plataforma de anúncios, não integrando a Taxa de Prestação de Serviços. ${pl.verba.trim()}`);
+  H('CLÁUSULA SÉTIMA - DO PRAZO');
+  if(combo)Pa(`7.1 Este acordo terá vigência de ${months} (${extInt(months)}) meses, de ${start?brDate(first):'[preencher]'} a ${end?fmtD(end):'[preencher]'}, a contar da assinatura do presente contrato, renovável automaticamente após esse período, salvo aviso prévio com ${R.aviso} (${extInt(+R.aviso)}) dias de antecedência a cada data de renovação contratual.`);
+  else Pa('7.1 Este acordo vigorará a partir da assinatura do presente contrato até a conclusão dos serviços contratados e o pagamento integral do valor ajustado.');
+  H('CLÁUSULA OITAVA – DA RESCISÃO');
+  if(combo){
+    Pa(`8.1 Caso a CONTRATANTE decida pela rescisão do Contrato, de forma unilateral e imotivada, antes do término de sua vigência, esta deverá comunicar sua intenção à CONTRATADA e a data desejada para o término da contratação, devendo proceder com o pagamento de uma multa correspondente a ${R.rescisao}% (${extInt(+R.rescisao)} por cento) das parcelas vincendas do contrato;`);
+    Pa('8.2 Na hipótese de rescisão contratual pela CONTRATANTE de forma unilateral e imotivada, não haverá a devolução de qualquer valor por parte da CONTRATADA.');
+  }else Pa('8.1 Na hipótese de rescisão contratual pela CONTRATANTE de forma unilateral e imotivada após o início dos serviços, não haverá a devolução de qualquer valor por parte da CONTRATADA.');
+  H('CLÁUSULA NONA – DA NÃO EXCLUSIVIDADE');
+  Pa('9.1 O serviço é prestado em caráter NÃO EXCLUSIVO, eis que a CONTRATADA pode captar clientes para outras empresas, sem qualquer vínculo de preferência ou exclusividade com a CONTRATANTE. Assim como, a CONTRATANTE poderá contratar outros prestadores de serviços que desenvolvam atividades de igual finalidade da CONTRATADA.');
+  H('CLÁUSULA DÉCIMA – DO SIGILO / CONFIDENCIALIDADE');
+  Pa('10.1 As partes convencionam que toda e qualquer informação transferida entre elas será considerada confidencial e privilegiada, e não será divulgada a terceiros sem o expresso consentimento das partes.');
+  Pa('10.2 A CONTRATADA garante o sigilo e tratamento dos dados pessoais da CONTRATANTE de acordo com a Lei n. 13.709/2018, Lei Geral de Proteção de Dados Pessoais (LGPD).');
+  Pa('10.2.1 A CONTRATADA não se responsabiliza em caso de vazamento de dados pessoais por parte da CONTRATANTE ou de terceiros sem qualquer vínculo com a CONTRATADA.');
+  Pa('10.2.2 A CONTRATANTE autoriza o fornecimento e uso de seus dados, com a finalidade de formalizar este contrato, estando ciente e de acordo com todos os dados neste preenchidos, nos termos da Lei n. 13.709/2018, Lei Geral de Proteção de Dados Pessoais.');
+  Pa('10.3 Considerando o interesse recíproco entre a CONTRATANTE e a CONTRATADA, as partes estabelecem ainda o seguinte:');
+  Pa('10.3.1 As Partes comprometem-se a reter a menor quantidade possível de dados e registros e excluí-los (i) tão logo atingida a finalidade de seu uso ou (ii) se encerrando o prazo determinado por obrigação legal, conforme preceitua o disposto no artigo 13, §2º da Lei do Marco Civil da Internet. As Partes se obrigam a realizar o tratamento de dados pessoais de acordo com as disposições legais vigentes, bem como nos moldes da Lei 13.709/2018, a Lei Geral de Proteção de Dados Pessoais (LGPD), visando dar efetiva proteção aos dados coletados de pessoas naturais que possam identificá-las ou torná-las identificáveis, utilizando-os tão somente para os fins necessários à consecução do objeto deste Contrato, ou nos limites do consentimento expressamente manifestado por escrito por seus respectivos titulares.');
+  Pa('Parágrafo primeiro – A CONTRATADA deverá, considerando os meios tecnológicos disponíveis e adequados às suas atividades, a natureza dos dados armazenados e os riscos a que estão expostos, adotar medidas físicas e lógicas, de caráter técnico e organizacional, para prover confidencialidade e segurança dos dados de modo a evitar sua alteração, perda, subtração e acesso não autorizado, bem como a violação da privacidade dos sujeitos titulares dos dados.');
+  Pa('Parágrafo segundo – A CONTRATADA procederá com os serviços de forma a viabilizar a observância pela CONTRATANTE às regras da LGPD.');
+  Pa('Parágrafo terceiro – As Partes concordam que o consentimento do titular no fornecimento de dados deverá ser livre, informado, inequívoco e relacionado a uma determinada finalidade.');
+  Pa('Parágrafo quarto – As Partes se comprometem mutuamente ao cumprimento da LGPD, sempre que solicitado ou necessário, além de utilizar os serviços seguindo as regras aplicáveis em relação ao tratamento de dados coletados.');
+  Pa('10.4 Quanto à CONFIDENCIALIDADE, a CONTRATANTE afirma não ceder a qualquer título a terceiros os dados pessoais das partes e dos clientes da CONTRATADA, respeitando sua privacidade, utilizando-os apenas para fins lícitos e expressamente nominados e autorizados pelos mesmos, adotando as melhores posturas e práticas com o fim de dar cumprimento às regras e princípios previstos na Lei Geral de Proteção de Dados Pessoais – LGPD (Lei n. 13.709/2018).');
+  H('CLÁUSULA DÉCIMA PRIMEIRA – DOS DIREITOS AUTORAIS');
+  Pa('11.1 Todos os recursos, arquivos, campanhas publicitárias e demais ferramentas que forem elaborados para o cumprimento do serviço contratado são de propriedade da CONTRATADA, reservando-se a mesma os direitos autorais, não podendo estes materiais serem copiados, reproduzidos, mudados, utilizados ou disponibilizados para terceiros, em todo ou em parte, sem sua expressa autorização, sob pena de multa e indenização prevista na Lei nº 9610/98, que dispõe sobre os Direitos Autorais;');
+  Pa('11.2 Os Direitos Autorais de toda a arte enviada pela CONTRATANTE para a realização dos serviços contratados serão de propriedade da mesma.');
+  H('CLÁUSULA DÉCIMA SEGUNDA - DAS DISPOSIÇÕES GERAIS');
+  Pa('12.1 As partes são contratantes totalmente independentes, sendo cada uma inteiramente responsável por seus atos, obrigações e conteúdo das informações prestadas, em toda e qualquer circunstância, visto que o presente instrumento não cria vínculo trabalhista, nem de representação comercial entre as mesmas, excluindo as obrigações previdenciárias e os encargos sociais, não havendo entre CONTRATADA e CONTRATANTE qualquer tipo de relação de subordinação. Sendo assim, nenhuma delas poderá declarar que possui qualquer autoridade para assumir ou criar qualquer obrigação, expressa ou implícita, em nome da outra, e nem a representar sob qualquer circunstância e em nenhuma situação;');
+  Pa('12.2 Os signatários do presente contrato asseguram e afirmam que são os representantes legais competentes para assumir em nome das partes as obrigações descritas neste contrato e representar de forma efetiva seus interesses;');
+  Pa('12.3 A impossibilidade de prestação do serviço causada por incorreção em informação fornecida pela CONTRATANTE ou por omissão no provimento de informação essencial à prestação não caracterizará descumprimento de obrigação por parte da CONTRATADA;');
+  Pa('12.4 Através do presente contrato, a CONTRATANTE permite que a CONTRATADA cite o nome e o logotipo da mesma com a finalidade exclusivamente institucional.');
+  H('CLÁUSULA DÉCIMA TERCEIRA - DO FORO');
+  Pa(`13.1 Para dirimir eventuais dúvidas e litígios oriundos do presente contrato, as partes elegem o foro da Comarca de ${R.foro}.`);
+  Pa('Por estarem assim justos e de acordo, CONTRATANTE e CONTRATADA firmam o presente instrumento, em 02 (duas) vias de igual teor.');
+  Pa(`${R.foro}, ${dateExt(new Date())}.`);
+  P.push(['s',`${cliN}\nCNPJ/CPF: ${cliD}\nCONTRATANTE`]);P.push(['s',`${cont}\nCNPJ: ${ccnpj}\nCONTRATADA`]);
+  const hl=t=>esc(t).replace(/\[preencher\]/g,'<span class="miss">[preencher]</span>');
+  const html=P.map(([k,t])=>k==='t'?`<h1>${esc(t)}</h1>`:k==='h'?`<h3>${esc(t)}</h3>`:k==='l'?`<p class="li">${hl(t)}</p>`:k==='s'?`<div class="sg">____________________________<br>${hl(t).replace(/\n/g,'<br>')}</div>`:`<p>${hl(t)}</p>`).join('');
+  const text=P.map(([k,t])=>t).join('\n\n');
+  return{html,text,miss:[...new Set(miss)]};
+}
+function renderContract(){
+  const r=CTROW;if(!r)return;const d=Object.assign(defaults(),r.data||{});d.agency=Object.assign({},d.agency,CAT&&CAT.brand||{});
+  const sel=d.mode==='combo'?`Combo contratado: <select id="ctPlan">${d.plans.map((p,i)=>`<option value="${i}" ${(d.contract&&d.contract.plan!=null?d.contract.plan:d.selected)===i?'selected':''}>${esc(p.name)} (${brl(p.price)}/mês)</option>`).join('')}</select>`:'';
+  $('#ctsel').innerHTML=sel;
+  const o=buildContract(d);
+  $('#ctwarn').innerHTML=o.miss.length?`<div class="warn">Faltam dados: ${o.miss.map(esc).join(', ')}. Complete no sistema e o contrato se atualiza.</div>`:'';
+  $('#ctdoc').innerHTML=o.html;CTROW.txt=o.text;
+  const pl=$('#ctPlan');if(pl)pl.onchange=async()=>{r.data.contract=Object.assign({},r.data.contract,{plan:+pl.value});await sb.from('proposals').update({data:r.data}).eq('id',r.id);renderContract()};
+}
+$('#ctX').onclick=()=>$('#ct').classList.remove('on');
+$('#ctEdit').onclick=()=>{if(!CTROW)return;$('#ct').classList.remove('on');openProposal(CTROW.id)};
+$('#ctCopy').onclick=async()=>{try{await navigator.clipboard.writeText(CTROW.txt||'')}catch(e){}toast('Contrato copiado ✓')};
+$('#ctPdf').onclick=()=>{document.body.classList.add('pdfct');setTimeout(()=>{window.print();setTimeout(()=>document.body.classList.remove('pdfct'),800)},150)};
+
+/* ---------- clientes ---------- */
+async function openCli(){
+  await loadClients();
+  const bc=document.body.classList;bc.remove('cat','lib','home','edit');bc.add('cli');drawCli();window.scrollTo(0,0);
+}
+function drawCli(){
+  $('#cliList').innerHTML=CLIENTS.length?CLIENTS.map(c=>`<details class="clr"><summary>${esc(c.company||c.name||'Sem nome')} <span class="stp" style="font-weight:500;color:var(--mut)">${esc(c.name&&c.company?'· '+c.name:'')}</span></summary>
+    <div class="two"><label class="f"><span>Nome</span><input data-cf="${c.id}:name" value="${esc(c.name)}"></label><label class="f"><span>Empresa</span><input data-cf="${c.id}:company" value="${esc(c.company)}"></label></div>
+    <div class="two"><label class="f"><span>WhatsApp</span><input data-cf="${c.id}:whatsapp" value="${esc(c.whatsapp)}"></label><label class="f"><span>CNPJ ou CPF</span><input data-cf="${c.id}:doc" value="${esc(c.doc)}"></label></div>
+    <label class="f"><span>Endereço completo</span><input data-cf="${c.id}:address" value="${esc(c.address)}"></label>
+    <div style="padding-bottom:12px"><button class="btn sm ghost" type="button" data-cd="${c.id}">Excluir cliente</button></div></details>`).join(''):'<p class="empty">Nenhum cliente ainda. Eles são salvos sozinhos quando você cria uma proposta.</p>';
+}
+let CFT=null;
+$('#cliList').addEventListener('input',e=>{
+  const el=e.target;if(!el.dataset.cf)return;const [id,f]=el.dataset.cf.split(':'),c=CLIENTS.find(x=>x.id===id);if(!c)return;
+  c[f]=el.value;clearTimeout(CFT);CFT=setTimeout(async()=>{const {error}=await sb.from('clients').update({[f]:c[f]}).eq('id',id);if(error)toast(error.message,true)},900);
+});
+$('#cliList').addEventListener('click',async e=>{
+  const b=e.target.closest('[data-cd]');if(!b||!confirm('Excluir este cliente? As propostas dele continuam salvas.'))return;
+  await sb.from('clients').delete().eq('id',b.dataset.cd);CLIENTS=CLIENTS.filter(x=>x.id!==b.dataset.cd);drawCli();
+});
+$('#cliAdd').onclick=async()=>{
+  const {data,error}=await sb.from('clients').insert({name:'Novo cliente',company:'',whatsapp:'',doc:'',address:''}).select().single();
+  if(error)return toast(error.message,true);CLIENTS.push(data);drawCli();const d=document.querySelector('#cliList details:last-child');if(d)d.open=true;
+};
+
+/* ---------- empresa, pix e combos ---------- */
+const CI=(l,p,v,t='text')=>`<label class="f"><span>${l}</span><input type="${t}" ${t==='number'?'step="any" inputmode="decimal"':''} data-p="${p}" value="${esc(v)}"></label>`;
+function buildCat(){
+  const c=CAT,b=c.brand,r=c.rules;
+  $('#catform').style.setProperty('--ac',b.color||'#1f5eff');
+  $('#catform').innerHTML=`<div class="wtop"><span class="wk">Empresa, Pix e combos</span><span class="esv" id="csv">Salva automaticamente</span></div>
+  <div class="wcard step" style="margin-bottom:14px"><h2 class="wt">Minha empresa</h2><p class="ws">Aparece no topo da proposta e no contrato.</p>
+    ${CI('Nome na proposta','brand.name',b.name)}${CI('Razão social (para o contrato)','brand.legalName',b.legalName)}
+    <div class="two">${CI('CNPJ','brand.cnpj',b.cnpj)}${CI('WhatsApp (com DDD, só números)','brand.whatsapp',b.whatsapp)}</div>
+    ${CI('Endereço completo','brand.address',b.address)}<div class="two">${CI('E-mail','brand.email',b.email)}${CI('Site / Instagram','brand.site',b.site)}</div>
+    ${CI('Cor principal','brand.color',b.color,'color')}
+    ${b.logo?`<div class="logoprev"><img src="${esc(b.logo)}" alt="Logo"><button class="btn sm ghost" type="button" data-act="rmlogo">Remover logo</button></div>`:''}
+    <label class="f"><span>${b.logo?'Trocar logo':'Logo (opcional)'}</span><input type="file" id="clogo" accept="image/*"></label></div>
+  <div class="wcard step" style="margin-bottom:14px"><h2 class="wt">Pix</h2><p class="ws">Aparece na proposta com o botão de copiar, e no contrato.</p>
+    <div class="two">${CI('Chave Pix','brand.pixKey',b.pixKey)}${CI('Tipo da chave (CNPJ, CPF, e-mail…)','brand.pixType',b.pixType)}</div>
+    <div class="two">${CI('Nome do favorecido','brand.pixName',b.pixName)}${CI('Banco','brand.bank',b.bank)}</div>${CI('Observação de pagamento (opcional)','brand.payNote',b.payNote)}</div>
+  <div class="wcard step" style="margin-bottom:14px"><h2 class="wt">Regras do contrato</h2><p class="ws">Valem para todos os contratos. Ajuste quando precisar.</p>
+    <div class="two">${CI('Dia de vencimento','rules.dueDay',r.dueDay,'number')}${CI('Aviso prévio (dias)','rules.aviso',r.aviso,'number')}</div>
+    <div class="two">${CI('Multa por atraso (%)','rules.multa',r.multa,'number')}${CI('Juros ao mês (%)','rules.juros',r.juros,'number')}</div>
+    <div class="two">${CI('Multa de rescisão (%)','rules.rescisao',r.rescisao,'number')}${CI('Foro (cidade, UF)','rules.foro',r.foro)}</div></div>
+  ${c.combos.map((p,i)=>`<div class="wcard step" style="margin-bottom:14px"><h2 class="wt">Combo padrão ${i+1}</h2><p class="ws">Valores iniciais de cada nova proposta. Você ajusta na hora.</p>
+    <div class="two">${CI('Nome','combos.'+i+'.name',p.name)}${CI('Contrato mínimo (meses)','combos.'+i+'.months',p.months,'number')}</div>
+    <div class="two">${CI('Preço (R$/mês)','combos.'+i+'.price',p.price,'number')}${CI('Valor se fosse avulso','combos.'+i+'.avulso',p.avulso,'number')}</div>
+    ${T('O que está incluso (uma linha por item)','combos.'+i+'.items',p.items,6)}${CI('Verba de anúncios (texto)','combos.'+i+'.verba',p.verba)}</div>`).join('')}`;
+  $('#clogo')?.addEventListener('change',onCatLogo);growAll();
+}
+async function openCat(n){
+  await loadCat();buildCat();
+  const bc=document.body.classList;bc.remove('lib','home','edit','cli');bc.add('cat');window.scrollTo(0,0);
+}
+let CATM=null;
+$('#catform').addEventListener('input',()=>{const el=$('#csv');if(el){el.textContent='Salvando…';el.className='esv w'}clearTimeout(CATM);CATM=setTimeout(async()=>{const ok=await saveCat(true);const e2=$('#csv');if(e2){e2.textContent=ok===false?'Não consegui salvar':'Salvo agora';e2.className=ok===false?'esv e':'esv'}cacheBrand()},1000)});
+
+/* ---------- inicialização do novo fluxo ---------- */
+$('#bNew').onclick=()=>eNew();
 init();
 </script>
 </body>
